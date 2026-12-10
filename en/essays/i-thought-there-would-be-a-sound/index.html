@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>I Thought There Would Be a Sound · Tianxing Yu</title>
+    <meta name="description" content="—Twelve years in the life of a Soviet immigrant child December 25, 1991. Maryland. Sasha Goldin, eighteen, was in his basement waiting for a program to…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/i-thought-there-would-be-a-sound/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="I Thought There Would Be a Sound · Tianxing Yu" />
+    <meta property="og:description" content="—Twelve years in the life of a Soviet immigrant child December 25, 1991. Maryland. Sasha Goldin, eighteen, was in his basement waiting for a program to…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2026-09-02" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/#article","url":"https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/","mainEntityOfPage":"https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/","headline":"I Thought There Would Be a Sound","name":"I Thought There Would Be a Sound","description":"—Twelve years in the life of a Soviet immigrant child December 25, 1991. Maryland. Sasha Goldin, eighteen, was in his basement waiting for a program to…","datePublished":"2026-09-02","inLanguage":"en","genre":"Fiction","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/i-thought-there-would-be-a-sound/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"I Thought There Would Be a Sound","item":"https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Fiction</p>
+        <h1>I Thought There Would Be a Sound</h1>
+        <p class="essay-date"><time datetime="2026-09-02">Sep 2, 2026</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">—Twelve years in the life of a Soviet immigrant child</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">December 25, 1991. Maryland.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">Sasha Goldin, eighteen, was in his basement waiting for a program to finish running. The television was on upstairs. CNN. His father called from the top of the stairs: “Come up. He’s reading it.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">By the time he got upstairs, Gorbachev was halfway through. His voice was flat, as though he were reading a quarterly report. His father sat in the middle of the sofa, holding the remote like a button he had no intention of pressing. Uncle Boris sat at the other end. His mother was in the kitchen. She did not come out.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">Outside, it was broad daylight on Christmas Day. An inflatable Santa stood on the neighbors’ lawn across the street, nodding endlessly in the wind. The Goldins did not celebrate Christmas. Theirs was the only television on the street showing Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">At 7:32 p.m. Moscow time, the red flag came down over the Kremlin. CNN cut to a Toyota commercial.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">His father said, “I thought there would be a sound.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">September 1978. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="9">Sasha was five. He remembered three things about that autumn.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="10">The first: his father came home at two in the afternoon. It was a Tuesday. He sat down at the kitchen table in his overcoat and stayed there for a long time without taking it off. It was dark by the time his mother returned from work. His father was still wearing the coat. Later, Sasha learned that this was the day after they had submitted their application to emigrate. The State Planning Committee had taken one morning to fire his father. Before firing him, they held a meeting. Everyone in the department spoke. His father spoke too. What his father said was, “All right.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="11">The second: Aunt Valya, who used to give him candy, began walking along the other side of the courtyard. There was an iron rocket in the middle, half its red paint flaking off, which he and all the other children climbed. Aunt Valya used to walk on this side of the rocket. Now she walked on the other side. He asked his mother why. His mother said Aunt Valya’s legs hurt.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="12">The third: every evening his father sat in the kitchen with a notebook in front of him and closed his eyes. After a while he opened them, turned a page, and closed them again. His grandmother had said that people closed their eyes when they prayed, so he thought his father was praying. No one in his family prayed. Especially not his father.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="13">It was many years before he learned what this was. Customs regulations forbade taking manuscripts out of the country. His father had three years of theorems in that notebook. The three years of theorems could not leave. A person could. So his father was memorizing them. A thirty-four-year-old mathematician, sitting in his kitchen every evening, committing three years of his own life to memory.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="14">Before he was fired, his father’s job at the State Planning Committee was to prove that Soviet living standards were higher than American ones. A real job. Real mathematics. A proof every quarter. His father later said he did not hate that. Anyone could cook the books. He had done it for eight years and never felt he had lost anything. What he hated was something else. In 1961, at seventeen, he had applied to the physics department at Moscow State University. He wanted to study astrophysics. The physics department had a number that was never put on paper, and that year its quota for Jews was already full. The mathematics department accepted him. His father never once got to look at the stars he wanted to see.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="15">“I could cook their books,” his father said. “They wouldn’t let me look at the stars.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="16">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="17">May 1979. Sheremetyevo Airport.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="18">Before leaving, each of them paid five hundred rubles to renounce Soviet citizenship. You had to pay to stop being something. His father said it was the best economics lesson he had ever had.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="19">The three of them queued at customs for four hours. Every family ahead of them had its suitcases searched. When their turn came, a customs officer pulled out his father’s notebook, leafed through it, and asked, “Manuscript?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="20">“Mathematics.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="21">“Do you have an export certificate from the Academy of Sciences?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="22">“No.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="23">“Then no.” The officer put the notebook into a basket behind the desk. There were already many notebooks in it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="24">His father said, “All right.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="25">His mother’s hand rested on his shoulder and squeezed once. He did not know whether the squeeze was meant for him, or whether his mother herself needed something to hold on to.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="26">They went to Vienna. A hotel on the outskirts, Russian filling the corridors, every room containing a family and two suitcases. His father was sitting at the table when Sasha fell asleep the first night. He was still sitting there when Sasha woke the next morning. There was a stack of paper on the table. Hotel stationery. Forty pages, written on both sides. His mother stood in the doorway and said, “Let him write.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="27">The paper stayed at Sheremetyevo. The theorems reached Vienna.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="28">Then came Italy, a small seaside town called Ladispoli, where all the Soviet Jews waiting for American visas waited. His mother sold a set of bedsheets, a Zenit camera, and two tins of caviar at the market. The Italian buyers bargained hard. They knew the people selling were all desperate to get to America. His father did not go to the market. His father stayed at the hotel and finished page forty-one.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="29">In October 1979, they arrived in Maryland. His father found a position in the mathematics department at the University of Maryland. Two years later, his mother joined NASA Goddard. Sasha started elementary school. His full name was Alexander. The American teachers thought it too long and called him Alex. From then on he was Sasha at home and Alex at school. Two names. One country.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="30">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="31">March 1983. Maryland.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="32">In Florida, Reagan told a gathering of evangelical ministers that the Soviet Union was an evil empire. The next day, Sasha’s fourth-grade teacher asked, “Alex, you come from the Soviet Union. Why don’t you tell everyone what it’s like inside the evil empire?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="33">Sasha was nine. He stood up and thought for a moment. He said it snowed there. His grandmother made dumplings, two hundred at a time, and froze them outside the window. There was an iron rocket in the courtyard that you could climb all the way to the top.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="34">The class was disappointed. One boy asked whether he had seen the Gulag. Another asked whether they had McDonald’s. The teacher said, “Thank you, Alex. You can sit down.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="35">As he sat down, he understood something: Americans did not want the version he remembered. Later, he learned the version they wanted too. Secret police. Queues. No bananas. Every sentence in that version was true. It just wasn’t his. His version contained only snow, dumplings, and an iron rocket. He put his version away. From then on he told only the one they wanted.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="36">That evening, he brought the teacher’s question home. His father was slicing bread. He stopped.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="37">“Evil,” his father said, “is a word from the movies. It isn’t evil. It’s a personnel department. A personnel department that won’t let you look at the stars.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="38">“Reagan says it’ll fall.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="39">“Empires, I don’t know. Personnel departments don’t fall. They only change their names.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="40">His father’s colleagues liked to introduce him at parties by saying, “Lev escaped from the Soviet Union.” His father corrected them every time. “I didn’t escape. I applied. I filled in the forms. They approved them.” No American thought the distinction mattered. His father thought it was the only distinction that mattered. A man who escaped was a hero. A man who applied was a man who had filled in a form. His father did not want to be a hero. The thing he had wanted to be had already been denied him in 1961.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="41">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="42">July 1990. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="43">His father took twelve gifted American mathematics students to the Soviet Union on a two-week exchange. Sasha was sixteen. He went along.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="44">Sheremetyevo again. In 1979 they had searched their suitcases for four hours and taken forty pages of paper. In 1990, the customs officer glanced at the blue booklet and waved them through. As Sasha passed, he looked back at the counter. There was still a basket behind it. He did not know what they put in it now.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="45">Moscow was queuing. The McDonald’s on Pushkin Square had been open for six months. Its line curved from the entrance out onto the street and back again, longer than any line he remembered. His mother used to queue for butter. Now they were queuing for America. His father stood at the end of the line for a long time, watching. Then he led Sasha back the way they had come and stopped in front of a gray building beside the Kremlin.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="46">“I spent eight years in here proving we lived better than the Americans.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="47">It was a fifteen-minute walk from that building to the end of the McDonald’s line.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="48">They visited their old courtyard on Lenin Avenue. The iron rocket was still there. All the red paint had gone. What remained was deep brown rust. It was much smaller than he remembered. He sat on its second rung with his knees against the third. An old woman on a bench watched them. He did not know whether she was Aunt Valya. He did not ask. Neither did his father.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="49">On the afternoon of the fifth day, he threw a pebble at a police car parked by the road. He did not know why. Perhaps because of 1978. Perhaps simply because he was sixteen. The pebble struck the car door with a small sound. Two policemen got out.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="50">His father walked over. He spoke in rapid Moscow Russian, of which Sasha understood half. The half he understood did not matter. What mattered was that his father’s voice had changed. It had not become quieter. It had become older. It was the voice of that Tuesday in 1978, when he sat in the kitchen wearing his overcoat. His father took a packet of Marlboros from his pocket. The policemen took the cigarettes and returned to the car.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="51">That evening, a man named Gennady Petrovich came to the hotel to see his father. He had heard that Lyova was back. Only people from his father’s old life in Moscow called him Lyova. Gennady had grown fat. He brought a bottle of Armenian brandy and a business card: Progress Cooperative, General Director. He dealt in computers, importing 386s from Singapore. He wanted Lyova to help him find a company in Maryland. He was happy. He kept laughing. He clapped Sasha on the shoulder and said, “See? We’re all businessmen now.” His father had two drinks with him. They shook hands.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="52">After Gennady left, Sasha asked, “Was he the one who—”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="53">“Yes.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="54">“The one who chaired that meeting in 1978.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="55">“Yes.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="56">“You shook his hand.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="57">“He doesn’t remember. You can’t settle accounts with someone who doesn’t remember.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="58">“Does he really not remember?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="59">His father thought for a moment. “He remembers the meeting. What he doesn’t remember is there being anything wrong with it. Those are two different things.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="60">On the flight home, as they crossed the Baltic Sea, Sasha said the sentence he had been preparing for five days: “Thank you for getting us out.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="61">His father looked out the window. A long time passed.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="62">“Don’t thank me. I didn’t leave for you. I left for myself. You came along.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="63">Another silence.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="64">“What frightened me most was never that they wouldn’t let us go. It was that they would, and I’d discover it was the same outside.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="65">“Is it?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="66">“The personnel departments outside don’t care whether you look at the stars. That’s the only difference.” His father pulled down the window shade. “That difference is enough.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="67">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="68">August 19, 1991. Maryland.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="69">The news of the coup arrived in the morning. His father sat in front of the television for three days. He did not shave for three days, which was a serious matter in the Goldin household. They tried calling Moscow. They could not get through. Every line was busy. Sasha had a summer job at a computer shop near his school. Every day when he came home, his father was still in the same place.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="70">On the second evening his father said, “If they win.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="71">“We weren’t going back anyway.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="72">“Whether you go back is one thing. Whether you can go back is another.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="73">Sasha did not understand the difference then. He was seventeen, with a blue passport. There was nowhere in the world he could not go.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="74">On August 21, the coup failed. The tanks withdrew. His father switched off the television and said, “It’s not over yet.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="75">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="76">December 25, 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="77">Now. Now Uncle Boris sat at the other end of the sofa.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="78">Uncle Boris and his father had submitted their applications on the same day in 1978. His father’s was approved. Boris’s was not. The reason given was “access to classified information.” He had worked for three years in a “mailbox,” one of those research institutes with no name, only a post-office box number. After he was fired, he became a boiler operator, heating a residential district for thirteen years. In the spring of 1991, the door opened. Anyone could leave. He arrived in Maryland in September and stayed in the Goldins’ guest room, seeming perpetually jet-lagged, looking at everything twice.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="79">When the red flag came down, Boris watched it twice. Then he said, “If I’d known, I’d have waited another four months.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="80">No one laughed. Then his father did, briefly.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="81">The telephone rang. It was Bob, the department chair. Bob said, “Lev, you must be so happy. Merry Christmas!” His father said, “Thank you, Bob.” After hanging up, he said in Russian, “He thinks I’ve won a ball game.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="82">His mother came out of the kitchen with a pot of soup, set it on the table, glanced at the tricolor on the television, and went back to the kitchen. That evening she said just one thing: “I finished watching this at customs in 1979.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="83">Sasha stood behind the sofa. He felt nothing. He had tried. He had tried to feel something, the way he had tried to talk about the Gulag in fourth grade. He knew what this day meant to the three adults in the room. He knew every detail: the physics department in 1961, the meeting in 1978, the forty pages, the thirteen years of boilers. He knew. But he stood there as though he were watching news about someone else’s family. He was American. He was eighteen. He had a program running in the basement, calculating a table of prime numbers. No one had told him to calculate it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="84">Without turning around, his father said, “You don’t feel anything, do you?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="85">“I’m sorry.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="86">“Don’t be sorry.” His father still did not turn around. “This is the one thing I’ve achieved in my life.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="87">At two in the morning, Sasha came downstairs for a glass of water. The study light was on. His father sat at the desk with a yellow legal pad and a pencil, working something out. On that Tuesday evening in September 1978, his father had done mathematics in the kitchen. On their first night in Vienna in May 1979, his father had done mathematics. On December 25, 1991, the Soviet Union was gone. His father was doing mathematics.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="88">Sasha stood in the doorway and watched for a while. He remembered someone his father had mentioned: Andrei Sakharov, who had died two years earlier and had not lived to see this day. Sakharov had been allowed everything—physics, the hydrogen bomb, medals—and then he had handed it all back. His father had been allowed nothing, so he had nothing to hand back. His father had said he did not know which of the two was luckier.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="89">Sasha switched off the hall light and went upstairs. It would be many years before he could put into words what he learned that night: his father had never escaped from the Soviet Union. His father had simply taken the one thing they could not confiscate and moved house.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="90">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="91">February 24, 2022. Maryland.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="92">The same sofa. Reupholstered twice. Never moved.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="93">Lev Goldin was seventy-eight. He still held the remote in his hand. CNN. There were sounds in the sky above Kyiv.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="94">Sasha was forty-eight, sitting beside him. Half his hair had gone gray too. He owned a company on the West Coast. His mother had been dead five years. Uncle Boris had died the year before. At five that morning his father had called and said only, “Sasha. Come home.” He had flown back from San Francisco just to sit in this spot.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="95">This time, he felt everything.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="96">His father said, “This time there’s a sound.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="97">From that day on, they could not go back. It was no longer a matter of choosing not to. They could not. It had taken him thirty-one years to understand the difference his father had described in August 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="98">The gray building where his father had cooked the books for eight years had been called the State Duma since 1994. The people voting in that building this week sat in the same rooms where his father had once proved their standard of living. The personnel department had changed its name for the third time.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="99">His father watched for five minutes and turned off the television. Sasha had never seen him turn it off. In 1991 he had not turned it off. He had waited twelve years. He could not turn it off. Today he did. He had waited twelve years and heard no sound. The sound had arrived thirty-one years late. He listened for five minutes.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="100">His father stood up and went into the study. He left the door ajar.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="101">Sasha sat alone on the sofa. This time, he was the one in the middle. The one thing his father had achieved in his life had lasted thirty-one years. Today it expired.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="102">From the study came the sound of a pencil. The kitchen in 1978. Vienna in 1979. Christmas in 1991. The year 2022. All his life, his father had trusted only one sound.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="103">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="104">(The end)</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

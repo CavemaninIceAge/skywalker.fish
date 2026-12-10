@@ -1,0 +1,8 @@
+# English essays live under /en/essays/<slug>/ and Chinese ones under /zh/essays/<slug>/;
+# the bare folders lead to the matching home page.
+/en / 301
+/en/ / 301
+/en/essays / 301
+/en/essays/ / 301
+/zh/essays /zh/ 301
+/zh/essays/ /zh/ 301

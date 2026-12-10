@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>Diary — Choosing Peking University · Tianxing Yu</title>
+    <meta name="description" content="I got up at eight this morning and discussed university applications with the Tsinghua admissions team, the Peking University admissions team, my eldest…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/diary-20250703/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/diary-20250703/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/diary-20250703/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/diary-20250703/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="Diary — Choosing Peking University · Tianxing Yu" />
+    <meta property="og:description" content="I got up at eight this morning and discussed university applications with the Tsinghua admissions team, the Peking University admissions team, my eldest…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/diary-20250703/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2025-07-03" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/diary-20250703/#article","url":"https://skywalker.fish/en/essays/diary-20250703/","mainEntityOfPage":"https://skywalker.fish/en/essays/diary-20250703/","headline":"Diary — Choosing Peking University","name":"Diary — Choosing Peking University","description":"I got up at eight this morning and discussed university applications with the Tsinghua admissions team, the Peking University admissions team, my eldest…","datePublished":"2025-07-03","inLanguage":"en","genre":"Diary","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/diary-20250703/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"Diary — Choosing Peking University","item":"https://skywalker.fish/en/essays/diary-20250703/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Diary</p>
+        <h1>Diary — Choosing Peking University</h1>
+        <p class="essay-date"><time datetime="2025-07-03">Jul 3, 2025</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">I got up at eight this morning and discussed university applications with the Tsinghua admissions team, the Peking University admissions team, my eldest aunt, my sister, and several of my aunt’s knowledgeable friends and relatives. A few of my sister’s main points struck me: ‘University is about experiencing life’; ‘If you want to do postgraduate study abroad, people overseas don’t understand all the tiny distinctions we make’; ‘Peking University’s policies on majors seem more accommodating.’ So I decided on the Economics Department at Peking University.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">People should live for what they believe in or love. Otherwise, existence has no value.</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -77,9 +77,9 @@ test('the home page holds the four sections in order, needs no login, and is ent
   assertEnglish(w);
   assertEnglish(w, 'header');
   assertEnglish(w, 'footer');
-  assert.equal(w.document.title, 'Tianxing Yu');
+  assert.equal(w.document.title, 'Tianxing Yu (于天行) · Peking University');
   w.setLanguage('zh');
-  assert.equal(w.document.title, '于天行');
+  assert.equal(w.document.title, '于天行（Tianxing Yu）· 北京大学');
   assert.match(text(w, '#about'), /哈尔滨/);
   w.close();
 });
@@ -117,7 +117,9 @@ test('the static page is English before any script runs', () => {
   const dom = new JSDOM(html);
   const d = dom.window.document;
   assert.equal(d.documentElement.lang, 'en');
-  assert.equal(d.title, 'Tianxing Yu');
+  assert.equal(d.title, 'Tianxing Yu (于天行) · Peking University');
+  assert.deepEqual([...d.querySelectorAll('main section')].map(section => section.id), ['top', 'about', 'projects', 'essays', 'contact']);
+  assertEnglish(dom.window);
   assert.doesNotMatch(d.querySelector('header').textContent.replace('中文', ''), /[\u3400-\u9fff]/);
   assert.equal(d.querySelector('[data-language=en]').getAttribute('aria-pressed'), 'true');
   dom.window.close();
@@ -154,7 +156,8 @@ test('every header label reserves the other edition so switching languages moves
   w.setLanguage('en');
   assert.equal(w.document.querySelector('.desktop-nav a').dataset.alt, messages.zh.navAbout);
   assert.equal(text(w, '.wordmark-text'), messages.en.name);
-  assert.equal(new URL(w.location.href).searchParams.get('lang'), 'en');
+  assert.equal(w.location.pathname, '/');
+  assert.equal(new URL(w.location.href).searchParams.get('lang'), null);
   assert.equal(w.localStorage.getItem('skywalker-language'), 'en');
   w.close();
 });
@@ -189,7 +192,7 @@ test('switching language on an article fetches the other edition before the page
   let release;
   const gate = new Promise(resolve => { release = resolve; });
   const w = await site({ hash: '#/essays/beijing-station', lang: 'zh', fetch: async url => {
-    if (String(url).startsWith('essays/en/')) await gate;
+    if (String(url).startsWith('/essays/en/')) await gate;
     return { ok: true, text: async () => fs.readFileSync(path.join(root, String(url)), 'utf8') };
   } });
   await tick();

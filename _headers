@@ -1,4 +1,19 @@
 /*
-  Cache-Control: no-cache, no-store, must-revalidate
-  Pragma: no-cache
-  Expires: 0
+  Cache-Control: public, max-age=0, must-revalidate
+
+# Fragments the reader loads by script; each essay has its own page under /en/essays/ and /zh/essays/.
+/essays/*
+  X-Robots-Tag: noindex
+
+# Plain-text summaries for AI assistants; useful to read, not meant as search results.
+/llms.txt
+  X-Robots-Tag: noindex
+/llms-full.txt
+  X-Robots-Tag: noindex
+
+/tests/*
+  X-Robots-Tag: noindex
+/tools/*
+  X-Robots-Tag: noindex
+/their-ink/*
+  X-Robots-Tag: noindex

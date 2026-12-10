@@ -1,0 +1,88 @@
+# Tianxing Yu (于天行)
+
+> Tianxing Yu (于天行) is an undergraduate at Peking University (entered 2025) whose interests span finance and computer science. He describes himself as a developer, financial researcher and social commentary enthusiast. skywalker.fish is his personal website, published in English and Chinese, with his background, projects and 38 essays, diary entries and short stories.
+
+- Name: Tianxing Yu (Chinese: 于天行; also written Yu Tianxing)
+- Study: Undergraduate at Peking University · Entered in 2025
+- Fields: Finance · Computer Science
+- Roles: Developer, financial researcher, and social commentary enthusiast
+- Education: Peking University (Undergraduate · Entered in 2025); Harbin No. 3 High School; High School Affiliated to Harbin Institute of Technology
+- Born in: Harbin, China
+- Website: https://skywalker.fish/ (English), https://skywalker.fish/zh/ (Chinese)
+- Email: txyu25@stu.pku.edu.cn
+- Profiles: GitHub https://github.com/CavemaninIceAge · Zhihu https://www.zhihu.com/people/changqin1917 · Hugging Face https://huggingface.co/SkywalkerFish · Quora https://www.quora.com/profile/SkywalkerFish
+
+## About, in his own words
+
+I was born in Harbin and now study in Zhongguancun, Beijing. I enjoy work in computer science, and lately I have been focusing on machine learning. I worked with upperclassmen on a quantitative finance project; beyond that, I have also taken on some contract software development. I want to do more hands-on work and, in the long run, become a capable senior software engineer. I have a wonderful cat named Miaomiao.
+
+Looking ahead: Learn more computer science, take part in more research and projects, and become as soon as I can an expert who understands the technical details of many fields; in the distant future, perhaps an entrepreneur.
+
+## Projects
+
+- [Harbin No. 3 High School alumni interview](https://github.com/CavemaninIceAge/harbin-no3-alumni-interview): A record of an interview for the school’s alumni association. Original document (Chinese): https://skywalker.fish/files/%E5%93%88%E4%B8%89%E4%B8%AD%E6%A0%A1%E5%8F%8B%E4%BC%9A%E9%87%87%E8%AE%BF.pdf
+- [skywalker.fish](https://github.com/CavemaninIceAge/skywalker.fish): The personal website you are visiting.
+- [Mahjong](https://github.com/Yizhilaomuji/Mahjong): An automated solver for Sichuan Mahjong, developed with XXY and ZRZ.
+- [Amazon_Chess_AI](https://github.com/CavemaninIceAge/Amazon_Chess_AI): A different kind of Game of the Amazons.
+- [Model CPPCC: Supporting the well-being of high school students studying away from home](https://github.com/CavemaninIceAge/model-cppcc-proposal): A Model CPPCC proposal on the mental health and living conditions of high school students studying away from home. Original document (Chinese): https://skywalker.fish/files/%E6%A8%A1%E6%8B%9F%E6%94%BF%E5%8D%8F-%E6%8F%90%E6%A1%88.docx
+
+## Essays
+
+Each piece has a page in English and in Chinese. Most were written in Chinese; the English pages are translations.
+
+- [Delusions of Reform](https://skywalker.fish/en/essays/delusion-of-reform/): 2026-09-02, fiction, written in Chinese. 中文：[改革妄想](https://skywalker.fish/zh/essays/delusion-of-reform/)
+- [The Only Reader](https://skywalker.fish/en/essays/the-only-reader/): 2026-09-02, fiction, written in Chinese. 中文：[唯一的读者](https://skywalker.fish/zh/essays/the-only-reader/)
+- [The Key and the Door](https://skywalker.fish/en/essays/key-and-door/): 2026-09-02, fiction, written in Chinese. 中文：[钥匙和门](https://skywalker.fish/zh/essays/key-and-door/)
+- [Who Did Not Come](https://skywalker.fish/en/essays/who-did-not-come/): 2026-09-02, fiction, written in Chinese. 中文：[谁没来](https://skywalker.fish/zh/essays/who-did-not-come/)
+- [I Thought There Would Be a Sound](https://skywalker.fish/en/essays/i-thought-there-would-be-a-sound/): 2026-09-02, fiction, written in Chinese. 中文：[我以为会有声音](https://skywalker.fish/zh/essays/i-thought-there-would-be-a-sound/)
+- [The End of Freshman Spring](https://skywalker.fish/en/essays/freshman-spring-end/): 2026-06-26, essay, written in Chinese. 中文：[大一下终](https://skywalker.fish/zh/essays/freshman-spring-end/)
+- [Wind Through the Cracks](https://skywalker.fish/en/essays/wind-in-cracks/): 2026-06-02, fiction, written in Chinese. 中文：[缝里的风](https://skywalker.fish/zh/essays/wind-in-cracks/)
+- [It Died Before Me](https://skywalker.fish/en/essays/it-died-before-me/): 2026-06-02, fiction, written in Chinese. 中文：[它比我先死了](https://skywalker.fish/zh/essays/it-died-before-me/)
+- [Dancing on the Ruins](https://skywalker.fish/en/essays/dancing-on-ruins/): 2026-06-02, fiction, written in Chinese. 中文：[在废墟上跳舞](https://skywalker.fish/zh/essays/dancing-on-ruins/)
+- [She Was Never That Strong](https://skywalker.fish/en/essays/she-was-never-that-strong/): 2026-06-02, fiction, written in Chinese. 中文：[她从来没有那么强大](https://skywalker.fish/zh/essays/she-was-never-that-strong/)
+- [Beijing, Forever](https://skywalker.fish/en/essays/beijing-station/): 2026-05-29, essay, written in Chinese. 中文：[永远的北京](https://skywalker.fish/zh/essays/beijing-station/)
+- [A Summer Eve Before Changing Majors](https://skywalker.fish/en/essays/transfer-summer-eve/): 2026-05-14, essay, written in Chinese. 中文：[转专业夏前夜](https://skywalker.fish/zh/essays/transfer-summer-eve/)
+- [Chasing the Next Bolt of Lightning (A Late Night Before the Computer Exam)](https://skywalker.fish/en/essays/chasing-lightning/): 2026-05-11, essay, written in Chinese. 中文：[追逐下一道闪电（机考前的一个深夜）](https://skywalker.fish/zh/essays/chasing-lightning/)
+- [An Ideal Type of Middle-Class Family](https://skywalker.fish/en/essays/ideal-middle-class/): 2026-05-10, essay, written in English. 中文：[一种理想的中产阶级家庭](https://skywalker.fish/zh/essays/ideal-middle-class/)
+- [Sunset at Yulinzhou](https://skywalker.fish/en/essays/yulinzhou-sunset/): 2026-01-30, essay, written in Chinese. 中文：[在鱼鳞洲的日落](https://skywalker.fish/zh/essays/yulinzhou-sunset/)
+- [A Birthday Wish for Myself](https://skywalker.fish/en/essays/birthday-self/): 2025-10-01, essay, written in Chinese. 中文：[生日自贺](https://skywalker.fish/zh/essays/birthday-self/)
+- [Diary — At Yandang Mountain](https://skywalker.fish/en/essays/diary-20250718/): 2025-07-18, diary, written in Chinese. 中文：[日记-在雁荡山](https://skywalker.fish/zh/essays/diary-20250718/)
+- [My Father, Yu Yangpeng](https://skywalker.fish/en/essays/not-crushed-by-ruins/): 2025-07-17, essay, written in Chinese. 中文：[我的父亲于洋鹏](https://skywalker.fish/zh/essays/not-crushed-by-ruins/)
+- [Diary — Remembering an Essay About “Sixteen Hundred”](https://skywalker.fish/en/essays/diary-20250711/): 2025-07-11, diary, written in Chinese. 中文：[日记-想起千六的一篇文章](https://skywalker.fish/zh/essays/diary-20250711/)
+- [Diary — Choosing Peking University](https://skywalker.fish/en/essays/diary-20250703/): 2025-07-03, diary, written in Chinese. 中文：[日记-选择北京大学](https://skywalker.fish/zh/essays/diary-20250703/)
+- [Diary — Flowers for Algernon](https://skywalker.fish/en/essays/diary-20250612/): 2025-06-12, diary, written in Chinese. 中文：[日记-献给阿尔吉侬的花束](https://skywalker.fish/zh/essays/diary-20250612/)
+- [The First Day After the Gaokao!](https://skywalker.fish/en/essays/after-gaokao-day1/): 2025-06-10, essay, written in Chinese. 中文：[高考后第一天！](https://skywalker.fish/zh/essays/after-gaokao-day1/)
+- [When I Wake and Draw the Curtains Again, a Crescent Hooks the Sky](https://skywalker.fish/en/essays/crescent-at-dawn/): 2025-06-01, essay, written in Chinese. 中文：[当我再度拉帘醒来，天边新月如钩](https://skywalker.fish/zh/essays/crescent-at-dawn/)
+- [15 Days Until the Gaokao](https://skywalker.fish/en/essays/15-days-to-gaokao/): 2025-05-23, essay, written in Chinese. 中文：[距离高考15天](https://skywalker.fish/zh/essays/15-days-to-gaokao/)
+- [111 Days to the Gaokao — A Stomach Flare-Up](https://skywalker.fish/en/essays/stomachache-111-days/): 2025-02-16, essay, written in Chinese. 中文：[距离高考111天-犯胃病](https://skywalker.fish/zh/essays/stomachache-111-days/)
+- [A Special Entry: 169 Days Until the Gaokao](https://skywalker.fish/en/essays/69-days/): 2024-12-20, essay, written in Chinese. 中文：[距高考169天特别增载](https://skywalker.fish/zh/essays/69-days/)
+- [Rereading a Poem](https://skywalker.fish/en/essays/rereading-a-poem/): 2024-09-10, essay, written in Chinese. 中文：[重读一首诗](https://skywalker.fish/zh/essays/rereading-a-poem/)
+- [Paddy Fields](https://skywalker.fish/en/essays/paddy-field/): 2024-09-10, essay, written in Chinese. 中文：[水田](https://skywalker.fish/zh/essays/paddy-field/)
+- [I Missed the Sea in Tanggu, but Found a Lake at Peking University](https://skywalker.fish/en/essays/beida-lake/): 2024-09-03, essay, written in Chinese. 中文：[没在塘沽看到海，却在北大看见湖](https://skywalker.fish/zh/essays/beida-lake/)
+- [Morning in the Fields?](https://skywalker.fish/en/essays/morning-in-the-fields/): 2024-09-01, essay, written in Chinese. 中文：[清晨在田野上？](https://skywalker.fish/zh/essays/morning-in-the-fields/)
+- [Diary — Resolving to Write The Road Not Taken](https://skywalker.fish/en/essays/resolve-to-write/): 2024-08-16, diary, written in Chinese. 中文：[日记-决心写《未选择的路》](https://skywalker.fish/zh/essays/resolve-to-write/)
+- [A Big Fragrant Pear from Korla](https://skywalker.fish/en/essays/korla-pear/): 2024-08-16, essay, written in Chinese. 中文：[库尔勒大香梨](https://skywalker.fish/zh/essays/korla-pear/)
+- [I Envy Your School-Day Romances](https://skywalker.fish/en/essays/envious-young-love/): 2024-08-12, essay, written in Chinese. 中文：[羡慕你们中学时代的恋爱](https://skywalker.fish/zh/essays/envious-young-love/)
+- [Arrived in Beijing!](https://skywalker.fish/en/essays/arrived-beijing/): 2024-07-10, essay, written in Chinese. 中文：[抵达北京！](https://skywalker.fish/zh/essays/arrived-beijing/)
+- [In Tianjin](https://skywalker.fish/en/essays/in-tianjin/): 2024-07-09, essay, written in Chinese. 中文：[在天津](https://skywalker.fish/zh/essays/in-tianjin/)
+- [In Kaiyuan](https://skywalker.fish/en/essays/in-kaiyuan/): 2024-07-03, essay, written in Chinese. 中文：[在开原](https://skywalker.fish/zh/essays/in-kaiyuan/)
+- [In Siping](https://skywalker.fish/en/essays/in-siping/): 2024-07-02, essay, written in Chinese. 中文：[在四平](https://skywalker.fish/zh/essays/in-siping/)
+- [Diary](https://skywalker.fish/en/essays/diary-20240701/): 2024-07-01, diary, written in Chinese. 中文：[日记](https://skywalker.fish/zh/essays/diary-20240701/)
+
+## 中文简介
+
+- 姓名：于天行（Tianxing Yu）
+- 学校：北京大学本科生，2025 级
+- 方向：金融学、计算机科学
+- 身份：开发者、金融研究员、社会评论爱好者
+- 教育经历：北京大学（本科 · 2025 级）；哈尔滨市第三中学校；哈尔滨工业大学附属中学校
+- 中文主页：https://skywalker.fish/zh/
+
+我出生在哈尔滨，现在在北京中关村读书。我很喜欢计算机科学相关的工作，最近主要在学习机器学习方向。我与学长有过一个量化金融的项目；除此以外，我还接过一些外包的软件开发业务。我希望多做一些实务的事情，长期中可以成为一个能胜任的高级计算机工程师。我有一只很好的猫咪叫喵喵。
+
+未来愿景：多学一点计算机科学，多参加科研与项目，早日成为一个懂很多领域技术细节的专家，在很远的未来可能是企业家。
+
+## Optional
+
+- [Full text of every essay in English and Chinese](https://skywalker.fish/llms-full.txt)
+- [Sitemap](https://skywalker.fish/sitemap.xml)

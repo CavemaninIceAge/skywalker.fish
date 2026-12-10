@@ -30,6 +30,27 @@ const links = {
   quora: "https://www.quora.com/profile/SkywalkerFish",
 };
 
+// Schools and projects are listed once here; tools/build.cjs reads them for structured data and llms.txt.
+const schoolList = [
+  { image: "/images/pku-emblem.png", alt: "pkuAlt", name: "pku", detail: "pkuDetail", url: "https://www.pku.edu.cn/" },
+  { image: "/images/h3z-emblem.png", alt: "h3zAlt", name: "h3z" },
+  { image: "/images/gdfz-emblem.png", alt: "hitAlt", name: "hitSchool" },
+];
+
+const projectList = [
+  { nameKey: "projectInterview", desc: "projectInterviewDesc", url: "https://github.com/CavemaninIceAge/harbin-no3-alumni-interview", download: "/files/哈三中校友会采访.pdf" },
+  { name: "skywalker.fish", desc: "projectSiteDesc", url: "https://github.com/CavemaninIceAge/skywalker.fish", code: true },
+  { name: "Mahjong", desc: "projectMahjongDesc", url: "https://github.com/Yizhilaomuji/Mahjong", code: true, shared: true },
+  { name: "Amazon_Chess_AI", desc: "projectAmazonDesc", url: "https://github.com/CavemaninIceAge/Amazon_Chess_AI", code: true },
+  { nameKey: "projectProposal", desc: "projectProposalDesc", url: "https://github.com/CavemaninIceAge/model-cppcc-proposal", download: "/files/模拟政协-提案.docx" },
+];
+function projectName(project) { return project.nameKey ? t(project.nameKey) : project.name; }
+
+// tools/build.cjs writes each page with its content already in <main> (data-prerendered names the
+// language). The first render keeps that markup when it shows the same view in the same language
+// instead of redrawing it; every later render draws as usual.
+let prerenderedLanguage = main.dataset.prerendered || null;
+
 /* === Routing ===
    The site is one page with anchored sections; only an essay opens as its own view.
    Older links (#/essays, #/projects, #/contact and the removed #/portfolio, #/adventures,
@@ -41,14 +62,19 @@ function parseHash(hash) {
   return { kind: "home", anchor: sectionIds.includes(anchor) || anchor === "main" ? anchor : "top", legacy: false };
 }
 
+// A prerendered essay page shows that essay whatever its hash; the home page routes by hash.
+function currentTarget() {
+  return pageEssay ? { kind: "article", slug: pageEssay } : parseHash(location.hash);
+}
+
 function route(options = {}) {
   viewGeneration++;
-  const target = parseHash(location.hash);
+  const target = currentTarget();
   applyLanguageChrome();
   if (target.kind === "article") { renderEssayArticle(target.slug); return target; }
   activeEssaySlug = null; essayMode = null; pendingReadingPosition = null;
   if (view !== "home" || options.force) renderHome();
-  document.title = t("name");
+  document.title = t("siteTitle");
   setCurrentSection(target.anchor === "main" ? "top" : target.anchor);
   return target;
 }
@@ -84,12 +110,19 @@ function applyLanguage(nextLanguage) {
   if (essayMode !== "parallel") essayMode = null;
   language = nextLanguage;
   try { localStorage.setItem("skywalker-language", language); } catch { /* Switching still works without storage. */ }
-  const url = new URL(location.href);
-  url.searchParams.set("lang", language);
-  history.replaceState(null, "", url);
+  history.replaceState(null, "", editionUrl());
   route({ force: true });
   if (focused) document.getElementById(focused)?.focus({ preventScroll: true });
   window.scrollTo({ top: scroll, behavior: "instant" });
+}
+
+// The address of this page in the current language: the path carries the language, and an
+// older ?lang= parameter is dropped once it has been read.
+function editionUrl() {
+  const url = new URL(location.href);
+  url.searchParams.delete("lang");
+  url.pathname = pageEssay ? essayPath(pageEssay) : homePath();
+  return url;
 }
 
 function cleanLegacyHash(target) {
@@ -97,6 +130,7 @@ function cleanLegacyHash(target) {
 }
 
 window.addEventListener("hashchange", () => {
+  if (pageEssay) return; // On an essay page a hash is only an in-page anchor.
   const wasHome = view === "home";
   const previousHash = currentHash;
   currentHash = location.hash;
@@ -116,17 +150,17 @@ window.addEventListener("hashchange", () => {
 });
 window.addEventListener("popstate", () => {
   const explicit = new URL(location.href).searchParams.get("lang");
-  if (supportedLanguages.includes(explicit) && explicit !== language) setLanguage(explicit);
+  const wanted = supportedLanguages.includes(explicit) ? explicit : pathLanguage() || "en";
+  if (wanted !== language) setLanguage(wanted);
 });
 
 function init() {
   setupHeader();
+  if (editionUrl().href !== location.href) history.replaceState(null, "", editionUrl());
   const target = route();
   if (target.kind === "home" && target.legacy) { cleanLegacyHash(target); scrollToAnchor(target.anchor); }
   currentHash = location.hash;
 }
-if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-else init();
 
 /* === Header === */
 // The back link on an essay steps back through history when the reader came from the home page,
@@ -138,6 +172,14 @@ function leaveEssay(event) {
 }
 
 function setupHeader() {
+  // Essay links are real addresses for crawlers, new tabs and shared links; a plain click opens
+  // the essay inside the page so the way back returns to the same spot.
+  main.addEventListener("click", event => {
+    const link = event.target.closest?.("a[data-essay]");
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    location.hash = `#/essays/${link.dataset.essay}`;
+  });
   document.querySelectorAll("[data-language]").forEach(button => {
     button.onclick = () => setLanguage(button.dataset.language);
   });
@@ -178,9 +220,16 @@ function observeSections() {
 }
 
 /* === Home === */
+function adoptPrerendered(sameView) {
+  const adopt = sameView && prerenderedLanguage === language;
+  prerenderedLanguage = null;
+  main.removeAttribute("data-prerendered");
+  return adopt;
+}
+
 function renderHome() {
   view = "home";
-  main.innerHTML = renderHero() + renderAbout() + renderProjects() + renderEssays() + renderContact();
+  if (!adoptPrerendered(!pageEssay)) main.innerHTML = renderHero() + renderAbout() + renderProjects() + renderEssays() + renderContact();
   setupEssayFilter();
   observeSections();
 }
@@ -195,24 +244,20 @@ function renderHero() {
         <p class="affiliation">${t("profileRoles")}</p>
         <div class="hero-actions">
           <a class="button primary" href="mailto:${links.email}">${t("email")}</a>
-          <a class="button" href="${links.github}" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="button" href="${links.zhihu}" target="_blank" rel="noopener noreferrer">${t("zhihu")}</a>
-          <a class="button" href="${links.huggingface}" target="_blank" rel="noopener noreferrer">HuggingFace</a>
+          <a class="button" href="${links.github}" target="_blank" rel="me noopener noreferrer">GitHub</a>
+          <a class="button" href="${links.zhihu}" target="_blank" rel="me noopener noreferrer">${t("zhihu")}</a>
+          <a class="button" href="${links.huggingface}" target="_blank" rel="me noopener noreferrer">HuggingFace</a>
         </div>
       </div>
       <figure class="portrait-wrap">
-        <img src="images/avatar.png" alt="${t("avatarAlt")}" width="375" height="400" />
+        <img src="/images/avatar.png" alt="${t("avatarAlt")}" width="375" height="400" fetchpriority="high" />
         <figcaption>${t("portraitCaption")}</figcaption>
       </figure>
     </section>`;
 }
 
 function renderAbout() {
-  const schools = [
-    { image: "images/pku-emblem.png", alt: "pkuAlt", name: "pku", detail: "pkuDetail" },
-    { image: "images/h3z-emblem.png", alt: "h3zAlt", name: "h3z" },
-    { image: "images/gdfz-emblem.png", alt: "hitAlt", name: "hitSchool" },
-  ];
+  const schools = schoolList;
   return `
     <section id="about" class="section about-section">
       <div class="shell">
@@ -239,13 +284,7 @@ function renderAbout() {
 }
 
 function renderProjects() {
-  const projects = [
-    { name: t("projectInterview"), desc: t("projectInterviewDesc"), url: "https://github.com/CavemaninIceAge/harbin-no3-alumni-interview", download: "files/哈三中校友会采访.pdf" },
-    { name: "skywalker.fish", desc: t("projectSiteDesc"), url: "https://github.com/CavemaninIceAge/skywalker.fish" },
-    { name: "Mahjong", desc: t("projectMahjongDesc"), url: "https://github.com/Yizhilaomuji/Mahjong" },
-    { name: "Amazon_Chess_AI", desc: t("projectAmazonDesc"), url: "https://github.com/CavemaninIceAge/Amazon_Chess_AI" },
-    { name: t("projectProposal"), desc: t("projectProposalDesc"), url: "https://github.com/CavemaninIceAge/model-cppcc-proposal", download: "files/模拟政协-提案.docx" },
-  ];
+  const projects = projectList.map(project => ({ ...project, name: projectName(project), desc: t(project.desc) }));
   return `
     <section id="projects" class="section projects-section">
       <div class="shell">
@@ -286,7 +325,7 @@ function renderEssays() {
             <time datetime="${essay.date}">${formatDate(essay.date)}</time>
             <div>
               <span class="tag">${t(kindLabels[essay.kind] || "kindEssay")}</span>
-              <h3><a href="#/essays/${essay.slug}">${esc(essay.title[language])}</a></h3>
+              <h3><a href="${essayPath(essay.slug)}" data-essay="${essay.slug}">${esc(essay.title[language])}</a></h3>
             </div>
           </article>`).join("")}
           ${sorted.length ? "" : `<p class="empty-state">${t("noEssays")}</p>`}
@@ -322,10 +361,10 @@ function renderContact() {
           <a href="mailto:${links.email}">${links.email}</a>
           <p>${t("phone")}${t("colon")}15045089401<br />QQ${t("colon")}2813243845</p>
           <div class="contact-links">
-            <a href="${links.github}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="${links.zhihu}" target="_blank" rel="noopener noreferrer">${t("zhihu")} ↗</a>
-            <a href="${links.huggingface}" target="_blank" rel="noopener noreferrer">HuggingFace ↗</a>
-            <a href="${links.quora}" target="_blank" rel="noopener noreferrer">Quora ↗</a>
+            <a href="${links.github}" target="_blank" rel="me noopener noreferrer">GitHub ↗</a>
+            <a href="${links.zhihu}" target="_blank" rel="me noopener noreferrer">${t("zhihu")} ↗</a>
+            <a href="${links.huggingface}" target="_blank" rel="me noopener noreferrer">HuggingFace ↗</a>
+            <a href="${links.quora}" target="_blank" rel="me noopener noreferrer">Quora ↗</a>
           </div>
           <p class="contact-note">${t("moreSoon")}</p>
         </div>
@@ -383,8 +422,8 @@ function essayEdition(meta, lang) {
     : meta.originalLanguage === "en" ? "zh" : "en";
   return {
     translationLanguage,
-    originalPath: `essays/${meta.slug}.html`,
-    translationPath: `essays/${translationLanguage}/${meta.slug}.html`,
+    originalPath: `/essays/${meta.slug}.html`,
+    translationPath: `/essays/${translationLanguage}/${meta.slug}.html`,
   };
 }
 
@@ -392,15 +431,20 @@ async function renderEssayArticle(slug) {
   view = "article";
   setCurrentSection("essays");
   const meta = essays.find(essay => essay.slug === slug);
+  // On an essay page the way back is the essays section of the home page in this language.
+  const backHref = `${pageEssay ? homePath() : ""}#essays`;
   if (!meta) {
-    document.title = t("name");
-    main.innerHTML = `<div class="article-page shell"><a class="back-link" href="#essays" onclick="leaveEssay(event)">${t("backEssays")}</a><p class="empty-state">${t("notFound")}</p></div>`;
+    adoptPrerendered(false);
+    document.title = t("siteTitle");
+    main.innerHTML = `<div class="article-page shell"><a class="back-link" href="${backHref}" onclick="leaveEssay(event)">${t("backEssays")}</a><p class="empty-state">${t("notFound")}</p></div>`;
     return;
   }
   if (activeEssaySlug !== slug) { activeEssaySlug = slug; essayMode = null; }
   const { translationLanguage, originalPath, translationPath } = essayEdition(meta, language);
-  if (!essayMode) essayMode = (language === meta.originalLanguage && !(language === "zh" && meta.hasChineseTranslation)) ? "original" : "translation";
+  const defaultMode = (language === meta.originalLanguage && !(language === "zh" && meta.hasChineseTranslation)) ? "original" : "translation";
+  if (!essayMode) essayMode = defaultMode;
   const mode = essayMode;
+  if (adoptPrerendered(pageEssay === slug && mode === defaultMode)) { pendingReadingPosition = null; return; }
   const generation = viewGeneration;
   const requestedLanguage = language;
   const position = pendingReadingPosition;
@@ -411,7 +455,7 @@ async function renderEssayArticle(slug) {
     ${["original", "translation", "parallel"].map(value => `<button type="button" class="filter-button reading-option${mode === value ? " is-active" : ""}" aria-pressed="${mode === value}" onclick="setEssayMode('${value}')">${t({ original: "readOriginal", translation: "readTranslation", parallel: "readParallel" }[value])}</button>`).join("")}
   </div>`;
   function header(title) {
-    return `<div class="article-page shell"><a class="back-link" href="#essays" onclick="leaveEssay(event)">${t("backEssays")}</a><article class="essay-article${mode === "parallel" ? " parallel-reading" : ""}">
+    return `<div class="article-page shell"><a class="back-link" href="${backHref}" onclick="leaveEssay(event)">${t("backEssays")}</a><article class="essay-article${mode === "parallel" ? " parallel-reading" : ""}">
       <header class="essay-header">
         <p class="tag">${t(kindLabels[meta.kind] || "kindEssay")}</p>
         <h1>${esc(title)}</h1>
@@ -453,3 +497,8 @@ async function renderEssayArticle(slug) {
     main.innerHTML = `${header(meta.title[language])}<div class="empty-state"><p>${t("essayLoadError")}</p><button type="button" class="button" onclick="route()">${t("retry")}</button></div>${footer}`;
   }
 }
+
+/* === Start ===
+   Last, so every declaration above exists: the scripts are deferred and may run after parsing. */
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+else init();

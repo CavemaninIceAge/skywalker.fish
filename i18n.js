@@ -16,7 +16,8 @@ const messages = {
     "navLabel": "主导航",
     "languageLabel": "选择语言",
     "skipToContent": "跳到正文",
-    "metaDescription": "于天行的个人网站：个人介绍、项目、随笔与联系方式。",
+    "siteTitle": "于天行（Tianxing Yu）· 北京大学",
+    "metaDescription": "于天行（Tianxing Yu）的个人网站。北京大学 2025 级本科生，关注金融学与计算机科学。这里有个人介绍、项目、中英双语随笔和联系方式。",
     "about": "关于我",
     "profileBio": "我出生在哈尔滨，现在在北京中关村读书。我很喜欢计算机科学相关的工作，最近主要在学习机器学习方向。我与学长有过一个量化金融的项目；除此以外，我还接过一些外包的软件开发业务。我希望多做一些实务的事情，长期中可以成为一个能胜任的高级计算机工程师。我有一只很好的猫咪叫喵喵。",
     "futureVision": "未来愿景",
@@ -25,7 +26,7 @@ const messages = {
     "pku": "北京大学",
     "pkuDetail": "本科 · 2025 级",
     "h3z": "哈尔滨市第三中学校",
-    "hitSchool": "哈尔滨市工业大学附属中学校",
+    "hitSchool": "哈尔滨工业大学附属中学校",
     "pkuAlt": "北京大学校徽",
     "h3zAlt": "哈尔滨市第三中学校校徽",
     "hitAlt": "哈尔滨工业大学附属中学校校徽",
@@ -83,7 +84,8 @@ const messages = {
     "navLabel": "Main navigation",
     "languageLabel": "Choose language",
     "skipToContent": "Skip to content",
-    "metaDescription": "Tianxing Yu’s personal website: background, projects, essays, and contact.",
+    "siteTitle": "Tianxing Yu (于天行) · Peking University",
+    "metaDescription": "Tianxing Yu (于天行), a Peking University undergraduate in finance and computer science: background, projects, bilingual essays, and contact.",
     "about": "About",
     "profileBio": "I was born in Harbin and now study in Zhongguancun, Beijing. I enjoy work in computer science, and lately I have been focusing on machine learning. I worked with upperclassmen on a quantitative finance project; beyond that, I have also taken on some contract software development. I want to do more hands-on work and, in the long run, become a capable senior software engineer. I have a wonderful cat named Miaomiao.",
     "futureVision": "Looking ahead",
@@ -137,10 +139,27 @@ const messages = {
 };
 
 const supportedLanguages = ["zh", "en"];
+const siteOrigin = "https://skywalker.fish";
 
+/* Every edition has its own address, so search engines and AI crawlers can read each one:
+   the English home is /, the Chinese home /zh/, and each essay has a page in both languages
+   at /en/essays/<slug>/ and /zh/essays/<slug>/. tools/build.cjs prerenders all of them. */
+function homePath(lang = language) { return lang === "zh" ? "/zh/" : "/"; }
+function essayPath(slug, lang = language) { return `/${lang}/essays/${slug}/`; }
+function pathLanguage(pathname = location.pathname) {
+  const match = /^\/(zh|en)(?:\/|$)/.exec(pathname);
+  return match ? match[1] : null;
+}
+// The slug when this document is a prerendered essay page rather than the home page.
+const pageEssay = (/^\/(?:zh|en)\/essays\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/.exec(location.pathname) || [])[1] || null;
+
+// A ?lang= parameter (older links) wins, then the language in the path. The root path names no
+// language: a remembered choice applies there, otherwise English.
 function initialLanguage() {
   const explicit = new URL(location.href).searchParams.get("lang");
   if (supportedLanguages.includes(explicit)) return explicit;
+  const fromPath = pathLanguage();
+  if (fromPath) return fromPath;
   try {
     const saved = localStorage.getItem("skywalker-language");
     if (supportedLanguages.includes(saved)) return saved;
@@ -180,8 +199,12 @@ function applyLanguageChrome() {
       button.dataset.alt = button.textContent;
     });
   }
+  // On an essay page the header and footer links lead back to the home page of this edition.
+  if (pageEssay) document.querySelectorAll("a[data-home]").forEach(link => link.setAttribute("href", homePath() + link.dataset.home));
+  const canonical = document.querySelector('link[rel="canonical"]');
+  if (canonical) canonical.href = siteOrigin + (pageEssay ? essayPath(pageEssay) : homePath());
   const description = document.querySelector('meta[name="description"]');
-  if (description) description.content = t("metaDescription");
+  if (description && !pageEssay) description.content = t("metaDescription");
 }
 
 function locale() { return language === "zh" ? "zh-CN" : "en-US"; }

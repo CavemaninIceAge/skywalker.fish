@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>我的父亲于洋鹏 · 于天行</title>
+    <meta name="description" content="今早十点出发，我和我爸开始三山五岳的行程。11:30我们到长春，长春龙嘉机场的飞机15:30才起飞。我在哈西站提议说：“吉林大学前卫南校区新开了一个六层商场，我…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/zh/essays/not-crushed-by-ruins/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/not-crushed-by-ruins/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/not-crushed-by-ruins/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/not-crushed-by-ruins/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="我的父亲于洋鹏 · 于天行" />
+    <meta property="og:description" content="今早十点出发，我和我爸开始三山五岳的行程。11:30我们到长春，长春龙嘉机场的飞机15:30才起飞。我在哈西站提议说：“吉林大学前卫南校区新开了一个六层商场，我…" />
+    <meta property="og:url" content="https://skywalker.fish/zh/essays/not-crushed-by-ruins/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="于天行的照片" />
+    <meta property="article:published_time" content="2025-07-17" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/zh/essays/not-crushed-by-ruins/#article","url":"https://skywalker.fish/zh/essays/not-crushed-by-ruins/","mainEntityOfPage":"https://skywalker.fish/zh/essays/not-crushed-by-ruins/","headline":"我的父亲于洋鹏","name":"我的父亲于洋鹏","description":"今早十点出发，我和我爸开始三山五岳的行程。11:30我们到长春，长春龙嘉机场的飞机15:30才起飞。我在哈西站提议说：“吉林大学前卫南校区新开了一个六层商场，我…","datePublished":"2025-07-17","inLanguage":"zh-CN","genre":"随笔","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/zh/#essays","name":"随笔 · 于天行","url":"https://skywalker.fish/zh/#essays"},"workTranslation":{"@id":"https://skywalker.fish/en/essays/not-crushed-by-ruins/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"于天行","item":"https://skywalker.fish/zh/"},{"@type":"ListItem","position":2,"name":"我的父亲于洋鹏","item":"https://skywalker.fish/zh/essays/not-crushed-by-ruins/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="Skip to content">跳到正文</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/zh/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="Tianxing Yu">于天行</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="主导航">
+          <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+          <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+          <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+          <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="选择语言">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="true" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="false" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="Menu">菜单</summary>
+            <nav data-nav="" aria-label="主导航">
+              <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+              <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+              <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+              <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="zh"><div class="article-page shell"><a class="back-link" href="/zh/#essays" onclick="leaveEssay(event)">← 返回随笔</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">随笔</p>
+        <h1>我的父亲于洋鹏</h1>
+        <p class="essay-date"><time datetime="2025-07-17">2025年7月17日</time></p>
+        <div class="reading-controls" role="group" aria-label="阅读方式">
+    <button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('original')">原文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('translation')">译文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">对照</button>
+  </div>
+      </header><p class="translation-note">中文原文</p><div class="essay-body" lang="zh-CN">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">今早十点出发，我和我爸开始三山五岳的行程。11:30我们到长春，长春龙嘉机场的飞机15:30才起飞。我在哈西站提议说：“吉林大学前卫南校区新开了一个六层商场，我们要不要到那里吃饭？”我爸难得的有兴致去看看他从前的母校，为此我也很高兴。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">走出解放大街的地铁站，我爸并不认识去学校的路，连地图都看错了，我才发现，他已经20年没来到过这片他口中的“伤心之地”了。比起去他从前就读的吉林大学前卫北校区，他明显更想去从前工作的长春地质学院。我问我爸长春地质学院的性质，他说那是一所吊车尾一本，他从前在那里教大学物理，细化到力学与几何光学。街道两侧的高层玻璃幕墙建筑他已经全不认识了，他去老文化公园的地质宫门前看了看，不敢也不会大方自信地向保安请求进入曾经任教的校园。我问保安可不可以进，保安说不可以。我爸一言不发，扒着玻璃向中眺望。保安说一声：“别把手搭在玻璃上，到时候还得擦”。他说：“好的好的，我知道。”但在他刚刚落手的地方，人体的油脂已经留下了清晰的手印，我掏纸去擦，擦不掉它。我爸手扒着另一侧的窗框，用略大于应该在那儿说话的声音给我讲里面苏联人设计的豪华供暖系统。离开时我问保安可不可以通融一下，保安摆摆手，没有说一句话。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">于洋鹏在20或25年前离开长春后，再也没有回来过、没有看过这里的任何建筑或老师。按照他对此处令人意外的“伤心之地”的描述，回到哈尔滨，或许是他人生中一场单纯是飞来横祸的转折，绝非任何意义上的权衡。白求恩医科大学就在吉林大学的对面，我奶奶讲的白求恩医科大学女学生的故事大概率是真的。我想在某个因果种子，我爸本应是一名吉林大学的物理学教授，我会有一个白求恩医科大学毕业的精英阶层的聪明的、身材苗条脸庞玲珑的医生母亲——或者在更恢弘的梦想中，我会有一个拥有一个巨大网络公司的父亲、一个在苏联解体后投机倒把大发横财的父亲。那些机会在因特网接入中国、苏联解体的时代曾经离我爸那么近，但是由于家里不给钱等的阻挠，他终究距离那无数个跨越阶层的机会只有一步之遥，不敢跨越。按照我妈的说法，我爸是个善良的人，那或许也让他在一些命运的逼迫下不敢坚持自己的选择，终究没有在黄金的四十年中实现自己的阶层跨越。而他曾经同寝室的同学，M君成为了北京大学的物理学教授；还有人在攀枝花做水利工程或大学教授；还有人是科技公司的老板。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">不论怎么说，这是个悲伤的故事，悲伤到足以逆转一个人的全然相反的另一种可能。而比起将之视作一场影响至今的悲剧，我更想把它看作一场单纯的教训。我觉得，人在一生中总是要或早或晚遇到一些重大的打击，看你如何应对如何在那次冲击后站起、并随之成为一个再也不能被打倒的而且明白你究竟要做谁的人。而人一旦在那次冲击前失败，就几乎注定终其一生患上一场精神的阳痿，从此人生不再是一场创造，而是一系列逐渐深入的妥协，后续的时代不会有自己的名字，而将被统称为“那件事儿后的时间”。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">对L君来说，那件事儿或许是多伦多大学的录取通知书比签证先到，或许是他更从前的中考失利；对于S君来说，那件事儿或许是没有考上三中而去了德强高中；对于W君来说，那件事儿或许是他的阅读障碍症。他们在极限只能险胜命运的奋斗中作出了不同的抉择，也为自己的后来选定了不同的现在。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">所幸我在2020年之后，逐渐从废墟之中重整，成为了一个有后来的人，而且创造了一个全新的刚健的精神。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">下午两点半我们回长春站坐火车到机场，我爸终究没有进去他从前就读的吉林大学前卫北校区，只在柳条街拍了曾经住过的宿舍，给M君发过去了，M教授从前通过棚子上爬窗户。不过我相信，我爸没法照出好的照片并编织出一句有趣的话，M教授应该也不知道和他说啥。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">从龙嘉到北京大兴，后期的飞机延误，我和我爸总还是很快乐。凌晨0:30我们终于抵达温州，网约车司机把我们从机场送到雁荡山游客中心处，没有提返程费的要求，我认为这就是文明。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">远山在没有纱窗的窗外，在略显潮湿的屋子可以窥见雁荡山巍峨的一角。一日终了。</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="Tianxing Yu">于天行</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="Back to top ↑">回到顶部 ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

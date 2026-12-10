@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>Arrived in Beijing! · Tianxing Yu</title>
+    <meta name="description" content="Today is one of the brightest moments of my life. Perhaps the brightest. I may have experienced several great victories in my life, but most involved…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/arrived-beijing/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/arrived-beijing/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/arrived-beijing/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/arrived-beijing/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="Arrived in Beijing! · Tianxing Yu" />
+    <meta property="og:description" content="Today is one of the brightest moments of my life. Perhaps the brightest. I may have experienced several great victories in my life, but most involved…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/arrived-beijing/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2024-07-10" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/arrived-beijing/#article","url":"https://skywalker.fish/en/essays/arrived-beijing/","mainEntityOfPage":"https://skywalker.fish/en/essays/arrived-beijing/","headline":"Arrived in Beijing!","name":"Arrived in Beijing!","description":"Today is one of the brightest moments of my life. Perhaps the brightest. I may have experienced several great victories in my life, but most involved…","datePublished":"2024-07-10","inLanguage":"en","genre":"Essay","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/arrived-beijing/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"Arrived in Beijing!","item":"https://skywalker.fish/en/essays/arrived-beijing/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Essay</p>
+        <h1>Arrived in Beijing!</h1>
+        <p class="essay-date"><time datetime="2024-07-10">Jul 10, 2024</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">Today is one of the brightest moments of my life. Perhaps the brightest.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">I may have experienced several great victories in my life, but most involved luck, or something like only partial mobilization: civilian industry at best, perhaps even the tiny fraction a medieval lord might muster in a preindustrial age. This struggle, though, was an immense undertaking to which I gave everything. For the first time in my life, I committed myself completely to a great project. Once it began, every other consideration had to serve the central goal. We could almost say it resembled the great powers’ total mobilization in the Second World War: every resource set in motion toward the ultimate objective. We absolutely had to win, shutting out all the supposedly rational, comprehensive objections from those talkative, seemingly literary intellectuals.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">When we look back from some distance in the future, we will find that this ride was more than a simple victory. It was the beginning of new ways of striving. In time I will return to Harbin and bid farewell to this modern life, a life outside the mire, like other people’s. But someone who has seen the light cannot forget the light he has seen. I still want to call every part of my life from this point onward “a Beijing kind of life.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">Cycling to Beijing is a miniature rehearsal of my future. Repeating my final school year is a long reenactment of the ride. Compared with my former life in Harbin, they differ as <i>Hearts of Iron</i> differs from <i>Europa Universalis</i>. Only by experiencing it myself have I finally felt that difference concretely and truly. The latter simply reproduces the same long life: because the struggle lasts so long, we have to account for every aspect of it. In the former, countless sovereign states in various stages of inertia emerge from their different circumstances, preparing for an “inevitable war,” ready to pay a total price for a victory they must never abandon.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">So I woke at seven and entered Tongzhou. The exhaustion of the mind moved into my limbs, changing from an abstract feeling into concrete pain. First my calves ached, then my backside, then my back, then my hands. It was as though an immense pain was waging a guerrilla campaign inside my body. Fortunately, my remaining strength was greater than the pain, so it could only roam about, fruitlessly announcing here and there that it still existed. The road continued with even greater monotony. The old alternation of village and countryside, countryside and village, disappeared beneath an endless mass of towns. It almost made you believe that all of North China was a suburb of Beijing. It was hot. There were more cars. I sweated. The buildings grew taller.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">“What will the moment of victory actually be like?” I asked myself. In the previous day’s imagining, I would set out in the coldest part of the night, stand on Beijing’s soil at dawn, and turn to see a new sun rising over Hebei.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">But I did not set out at dawn, and Langfang had no stretch of land broad enough to contain a sunrise. There were only endless buildings of different heights. After I entered Yanjiao, my aunt, who had come to meet me, had already parked two kilometers east of the Chaobai River. I insisted on seeing the end of the road, so we agreed I would go to the river to photograph the boundary sign. The “Beijing Boundary” sign was small, with a red background. I recorded myself crossing the finish line several times and chose the best take to announce the final victory. I took a roundabout route back and ended up an hour later than planned. My aunt had prepared flowers and a banner. Uncle Zhang Li took photographs beside us. At our feet stood the G102, kilometer 37 milestone. Behind us were some migrant workers. After helping the driver fetch water, they sat at a distance and watched. I seemed to read a distance in their faces, though they seemed never to show any expression at all.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">My aunt and the driver had parked two kilometers east of the Chaobai River. Wanting to cross the actual finish line, I still went to the river and repeatedly recorded videos of arriving in Beijing. The “Beijing Boundary” sign was red but very small, unlike all the provincial and city boundary signs I had seen before. From the Chaobai River, China Zun was visible in the distance. By the time I returned, it was around eleven. Zhang Li saw me first, then my aunt. She handed me a bouquet and a banner with something like “Yu Tianxing has cycled for fifteen days to reach Beijing” written on it, and told Zhang Li to take good photos of us. Several migrant workers watched from a distance. Ironically, they seemed like me, looking on at the attention and service from others that I had never received. I took out a wrench to dismantle the bicycle. I was filthy from head to foot, covered in dirt and grease. When I crouched down, Zhang Li crouched too. My aunt told me to stand up, and Zhang Li continued taking the bicycle apart for me.</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

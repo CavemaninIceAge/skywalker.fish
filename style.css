@@ -271,3 +271,8 @@ html[lang="zh-CN"] .eyebrow { letter-spacing: .24em; }
   .button, .project-card, .desktop-nav a, .language-switch button, .filter-button, .essay-item h3 a { transition: none; }
   .button:hover, .project-card:hover { transform: none; }
 }
+
+/* === Page not found === */
+.not-found h1 { margin-bottom: 1.2rem; font: 600 clamp(2.4rem, 6vw, 4.2rem)/1.05 var(--serif); letter-spacing: -.04em; }
+.not-found p { color: var(--muted); }
+.not-found .hero-actions { margin-top: 1.5rem; }

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>Rereading a Poem · Tianxing Yu</title>
+    <meta name="description" content="When cobwebs ruthlessly seal off my hearth, When smoke from the ashes sighs with poverty’s sorrow, I still stubbornly smooth the ashes of disappointment…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/rereading-a-poem/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/rereading-a-poem/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/rereading-a-poem/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/rereading-a-poem/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="Rereading a Poem · Tianxing Yu" />
+    <meta property="og:description" content="When cobwebs ruthlessly seal off my hearth, When smoke from the ashes sighs with poverty’s sorrow, I still stubbornly smooth the ashes of disappointment…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/rereading-a-poem/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2024-09-10" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/rereading-a-poem/#article","url":"https://skywalker.fish/en/essays/rereading-a-poem/","mainEntityOfPage":"https://skywalker.fish/en/essays/rereading-a-poem/","headline":"Rereading a Poem","name":"Rereading a Poem","description":"When cobwebs ruthlessly seal off my hearth, When smoke from the ashes sighs with poverty’s sorrow, I still stubbornly smooth the ashes of disappointment…","datePublished":"2024-09-10","inLanguage":"en","genre":"Essay","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/rereading-a-poem/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"Rereading a Poem","item":"https://skywalker.fish/en/essays/rereading-a-poem/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Essay</p>
+        <h1>Rereading a Poem</h1>
+        <p class="essay-date"><time datetime="2024-09-10">Sep 10, 2024</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="0">When cobwebs ruthlessly seal off my hearth,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="1">When smoke from the ashes sighs with poverty’s sorrow,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="2">I still stubbornly smooth the ashes of disappointment,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="3">And write with beautiful snowflakes: believe in the future.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="4"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="5">When my purple grapes turn to late-autumn dew,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="6">When my flowers nestle in someone else’s heart,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="7">I still stubbornly take a withered, frost-bound vine,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="8">And write on the desolate earth: believe in the future.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="9"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="10">I will make fingers of the waves surging to the horizon,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="11">I will make a palm of the sea that lifts the sun,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="12">And sway the warm, lovely pen of dawn,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="13">To write in a child’s hand: believe in the future.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="14"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="15">The reason I believe so firmly in the future</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="16">Is that I believe in the eyes of those yet to come—</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="17">Their lashes can brush away the dust of history,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="18">Their pupils can see through the pages of the years.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="19"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="20">Whether, for our rotting flesh,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="21">Our sorrow in losing the way, our pain in failure,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="22">People offer moved tears and profound sympathy,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="23">Or contemptuous smiles and biting ridicule,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="24"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="25">I firmly believe that, for our backbone,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="26">Our countless searches, wrong turns, failures, and successes,</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="27">They will offer a warm, objective, and fair judgment.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="28">Yes, I wait impatiently for their judgment.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="29"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="30">Friends, believe firmly in the future.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="31">Believe in unyielding effort.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="32">Believe in youth that triumphs over death.</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="33">Believe in the future. Love life.</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

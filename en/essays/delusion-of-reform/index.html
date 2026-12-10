@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>Delusions of Reform · Tianxing Yu</title>
+    <meta name="description" content="—Thirteen Years in the Life of a Moscow Engineer December 25, 1991. Moscow. Anatoly Grebnev, fifty-one, sat in front of the television. A bag rested on…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/delusion-of-reform/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/delusion-of-reform/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/delusion-of-reform/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/delusion-of-reform/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="Delusions of Reform · Tianxing Yu" />
+    <meta property="og:description" content="—Thirteen Years in the Life of a Moscow Engineer December 25, 1991. Moscow. Anatoly Grebnev, fifty-one, sat in front of the television. A bag rested on…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/delusion-of-reform/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2026-09-02" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/delusion-of-reform/#article","url":"https://skywalker.fish/en/essays/delusion-of-reform/","mainEntityOfPage":"https://skywalker.fish/en/essays/delusion-of-reform/","headline":"Delusions of Reform","name":"Delusions of Reform","description":"—Thirteen Years in the Life of a Moscow Engineer December 25, 1991. Moscow. Anatoly Grebnev, fifty-one, sat in front of the television. A bag rested on…","datePublished":"2026-09-02","inLanguage":"en","genre":"Fiction","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/delusion-of-reform/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"Delusions of Reform","item":"https://skywalker.fish/en/essays/delusion-of-reform/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Fiction</p>
+        <h1>Delusions of Reform</h1>
+        <p class="essay-date"><time datetime="2026-09-02">Sep 2, 2026</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">—Thirteen Years in the Life of a Moscow Engineer</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">December 25, 1991. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">Anatoly Grebnev, fifty-one, sat in front of the television. A bag rested on the stool by the door. Inside were a toothbrush, two pairs of underpants, a sweater, and a book he had not finished. The bag had been there since 1983. The toothbrush had been replaced three times.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">Gorbachev was reading. Grebnev wasn’t listening to the words; he was watching Gorbachev’s hands. The hands holding the speech were steady. His own hands had not been steady for twelve years.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">His illness was written in his medical record. Delusions of reform.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">March 1979. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">Grebnev was thirty-nine, an inspector in the Technical Inspection Department of the Red Proletarian Machine Tool Plant. Stamp No. 41. Before a machine left the factory, he was its last stop: he looked, he measured, he stamped. The stamp was round, with two lines in the center: “Technical Inspection,” “41.” A stamped machine was a machine that met the standard. This was his job, and also how he understood the world: to establish what a thing was, someone had to look at it, measure it, and stamp it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">For the fourth quarter of 1978, the factory reported 112 percent fulfillment of its production plan. Grebnev had counted: a third of the machines dispatched that quarter had parts missing—feed gearboxes, protective guards, motors. The machines were shipped to other factories, which had to supply the parts themselves. Those they couldn’t complete were left in the yard. A third of that 112 percent consisted of iron shells.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="9">He would not stamp machines with missing parts. The workshop manager took his stamp and stamped them for him.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="10">He began writing letters. The first to the factory Party committee, the second to the ministry, the third to Pravda, the fourth to the Central Committee, the fifth to the People’s Control Committee, the sixth to the procurator’s office. They were all short, one page, nothing but numbers: machines dispatched, machines missing parts, which parts, serial numbers of the incomplete machines. He used no adjectives. He thought the numbers were enough.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="11">One of the six letters received a reply. Pravda sent him a printed sheet: Your letter has been forwarded to the relevant authorities for action. The relevant authorities were the factory Party committee. They stapled the letter into his file, alongside his 1975 certificate of merit as an outstanding worker.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="12">He never finished the seventh letter. On March 19, two men came from the procurator’s office. The charge was Article 190-1 of the Criminal Code: dissemination of knowingly false fabrications defaming the Soviet state system. The fabrications were those numbers. First, they said, he would undergo an examination. The examination would be at the Serbsky Institute. When he left, he put his stamp in his pocket. He didn’t know why. He just took it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="13">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="14">April 1979. The Serbsky Institute.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="15">The doctor who questioned him was a woman of about fifty, very pleasant. She asked why he had written the letters. He said because the numbers were false. She asked how many he had written. Six, he said. She asked whether he believed he was the only one who had noticed. No, he said, everyone in the factory could see it. Then why, she asked, were you the only one who wrote?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="16">He thought for a moment and said he didn’t know.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="17">She asked him to explain a proverb: All that glitters is not gold. He said it meant that not everything with a stamp met the standard. She wrote that down. She asked him to explain another: One swallow does not make a spring. Neither does one letter, he said. She wrote that down too.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="18">She wrote on the paper. He would not see what she had written until thirteen years later. Diagnosis: sluggish schizophrenia. Symptoms: delusions of reform; an obstinate pursuit of truth; an inflated assessment of his own personality; a lack of critical insight into his own condition.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="19">An obstinate pursuit of truth. That was a symptom.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="20">In May, the assessment committee reached its conclusion: not criminally responsible; compulsory treatment recommended. He was not present at the court hearing. People deemed not responsible did not have to attend.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="21">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="22">1980. Kazan.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="23">The special psychiatric hospital was run by the Ministry of Internal Affairs. Walls, barbed wire, watchtowers—just like a labor camp, except that the people inside had no fixed sentences. A sentence had a number. Treatment did not.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="24">The orderlies were prisoners. A doctor came once a week. The medicine was haloperidol, with nothing to counteract its side effects. Once you took it, you could neither sit still nor stand steadily; you could only walk back and forth until your legs cramped, then sit, find you couldn’t sit, and walk again. Those who disobeyed were injected with sulfazin—sulfur suspended in oil, shot into the buttock, raising a fever of forty degrees for three days. Grebnev received it twice. The first time because he told the doctor he wasn’t ill. The second because he told the doctor he was.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="25">He learned to say nothing.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="26">The man who taught him shared his ward. His name was Kuzmin; he had been there seven years. Kuzmin really was ill. He believed he was Lenin’s grandson and wrote to the Central Committee every morning, then tore the letter up. Kuzmin told him: don’t speak to the doctors. They aren’t here to listen. They’re here to record. Everything you say becomes a symptom. If you say nothing, all they can record is “silent.” Silence isn’t a symptom. Silence counts as improvement.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="27">Grebnev thought: the only person here who has given me useful advice is a man who believes he is Lenin’s grandson.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="28">Lyudmila visited twice. The second time, she cried. She said the doctor had spoken to her, said the illness was hereditary, said Olya was fifteen and would one day need to go to university, to marry. “Tolya,” she said, “I have to think of Olya.” He said, “Then think of her.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="29">They divorced in 1981. He signed the papers with a shaking hand. It took three attempts to get his signature inside the box.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="30">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="31">1983. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="32">He was discharged. Nobody told him why, just as nobody had told him why he had been put there. The discharge certificate read: condition in remission; transfer to outpatient observation. Outpatient observation meant being registered at the district psychiatric dispensary, reporting once a month, being barred from driving, traveling abroad, carrying a gun, and returning to his former work.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="33">On the fifteenth of every month, he went to the dispensary. The nurse called his name. He went in. The doctor asked three questions: Are you sleeping well? Have you had any thoughts? Are you still writing letters? He answered: well, no, no. The doctor wrote “stable” in the register. Nine years, 108 visits, three questions, three answers.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="34">He found work loading and unloading at a vegetable depot. Potatoes arrived with thirty percent rotten; the books recorded forty percent. Nobody knew where the extra ten percent went. He saw it. He said nothing. He felt this was not cowardice. It was the treatment working.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="35">Every year, two weeks before November 7, two weeks before May Day, and whenever a foreign head of state visited, the dispensary sent a vehicle to collect the registered patients and hospitalize them for half a month. This was called preventive hospitalization. The first year, he hadn’t known. When the vehicle came, he had brought nothing and spent half a month wearing someone else’s trousers. From the second year on, he kept a bag by the door.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="36">The November ward always held the same handful of people: a Baptist, a man who had written a letter about Afghanistan, a man who wanted to emigrate, a man who really was mad. They nodded to one another, said nothing, stayed half a month, went home. Like a class reunion.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="37">In December 1986, Sakharov returned to Moscow from Gorky. The station was full of reporters; the arrival was televised live. Grebnev watched on the television in the loaders’ dormitory. The next day he reported to the dispensary. The nurse was the same nurse, the register the same register. Sakharov was an academician. The whole world knew his name. Grebnev was an inspector who had written six letters. Nobody knew his name, so nobody released him.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="38">He understood something: freedom was handed out by name. People without names stood at the back of the queue.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="39">In the spring of 1988, Olya came to see him at the vegetable depot. She was twenty-four and getting married. “Dad,” she said, “don’t come to the wedding. His family doesn’t know, and I don’t want them to.” As she spoke, she kept looking at the potatoes on the ground. “All right,” he said. From beneath his pillow he took an envelope containing the four hundred rubles he had saved and gave it to her. She took it. As she left, she glanced back at him. He remembered that look for a long time, unable to tell whether it held apology or something else. He felt that didn’t matter. She had taken the money. If she took the money, she was still his daughter.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="40">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="41">November 7, 1991. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="42">He woke at six in the morning and went to check the bag by the door. It was there. He straightened it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="43">Tanks had entered the city that August, then left. At the end of August, the Party had been suspended. Every day people on television talked about the past. They sounded like his letters, only with adjectives. He wasn’t sure whether the vehicle would still come this year. He waited.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="44">It hadn’t come by eight. It hadn’t come by ten. At noon, he boiled potatoes, ate them, and sat back down on the stool by the door. At three in the afternoon he heard a car downstairs and stood up. It was the neighbor’s son.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="45">Darkness fell. He opened the bag, took out the toothbrush, and put it back in the cup. The toothbrush had spent eight years in the bag. The cup had been empty all that time.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="46">On November 15, he went to the dispensary as usual. There were few people in the corridor. The doctor asked whether he was sleeping well. He said yes. There were dark circles beneath the doctor’s eyes, as though he hadn’t slept in three days. Grebnev wanted to ask him the same question. He didn’t.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="47">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="48">December 25, 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="49">Now. Now Gorbachev had finished reading.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="50">The flag over the Kremlin came down. Grebnev was thinking about those words in his medical record. Delusions of reform. The whole country had come down with it this year. There weren’t enough beds to treat them all.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="51">He was neither happy nor unhappy. He was considering a technical question: if an entire country met the criteria for a diagnosis, did it still count as a diagnosis?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="52">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="53">August 1992. Moscow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="54">A new law had passed in July, the Law on Psychiatric Care. One provision stated: psychiatry must not be used for nonmedical purposes. The dispensary sent out a notice. Those on the register could apply for reassessment.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="55">There were three people on the reassessment committee, two old and one young. The young one was a woman doctor, about thirty. She read his medical record from beginning to end. When she reached the 1979 page, she paused for a long time. He saw her lips move slightly, mouthing “an obstinate pursuit of truth.” She did not smile. She turned the file around, pushed it toward him, and said, “You have the right to see this.” He read it. Delusions of reform. An obstinate pursuit of truth. An inflated assessment of his own personality. A lack of critical insight into his own condition. He read it twice. Not badly written, he thought. Three of the four are true. She looked up at him.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="56">“Mr. Grebnev, do you still believe those numbers were false?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="57">“They were false.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="58">“Do you still write letters?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="59">“Not anymore.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="60">“Why?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="61">He thought for a moment. “Nobody needs my stamp anymore.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="62">She wrote a line on the final page of the file and signed it. The two older doctors signed too. The nurse brought the file over for his signature. The line read: diagnosis withdrawn; mentally healthy.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="63">He signed. His hand shook. It took two attempts. On the second, he got it inside the box.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="64">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="65">When he got home, he opened a drawer. Inside was a stamp: “Technical Inspection 41.” The one he had put in his pocket on March 19, 1979. They had confiscated it in Kazan, returned it when he was discharged, and it had spent nine years in the drawer. The ink had dried. He breathed on the stamp and pressed it onto the reassessment certificate the dispensary had given him, beside the words “mentally healthy.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="66">A faint circle. The words in the center were legible.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="67">Since March 1979, nobody had asked him to certify anything. This was the first time. He put the stamp back in the drawer.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="68">There was no bag on the stool by the door. The bag was in the cupboard. The toothbrush was in the cup.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="69">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="70">(The End)</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

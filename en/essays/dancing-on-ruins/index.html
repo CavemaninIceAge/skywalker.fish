@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>Dancing on the Ruins · Tianxing Yu</title>
+    <meta name="description" content="—A young Soviet rocker’s 1991 In August 1990, Viktor Tsoi died. When Misha heard the news in a Leningrad basement, he was prying open a dubbed cassette of…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/dancing-on-ruins/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/dancing-on-ruins/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/dancing-on-ruins/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/dancing-on-ruins/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="Dancing on the Ruins · Tianxing Yu" />
+    <meta property="og:description" content="—A young Soviet rocker’s 1991 In August 1990, Viktor Tsoi died. When Misha heard the news in a Leningrad basement, he was prying open a dubbed cassette of…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/dancing-on-ruins/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2026-06-02" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/dancing-on-ruins/#article","url":"https://skywalker.fish/en/essays/dancing-on-ruins/","mainEntityOfPage":"https://skywalker.fish/en/essays/dancing-on-ruins/","headline":"Dancing on the Ruins","name":"Dancing on the Ruins","description":"—A young Soviet rocker’s 1991 In August 1990, Viktor Tsoi died. When Misha heard the news in a Leningrad basement, he was prying open a dubbed cassette of…","datePublished":"2026-06-02","inLanguage":"en","genre":"Fiction","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/dancing-on-ruins/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"Dancing on the Ruins","item":"https://skywalker.fish/en/essays/dancing-on-ruins/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Fiction</p>
+        <h1>Dancing on the Ruins</h1>
+        <p class="essay-date"><time datetime="2026-06-02">Jun 2, 2026</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">—A young Soviet rocker’s 1991</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">In August 1990, Viktor Tsoi died.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">When Misha heard the news in a Leningrad basement, he was prying open a dubbed cassette of <i>Blood Type</i> with a screwdriver. He had played it so many times that the felt pad had worn out and the tape had jammed. He put the screwdriver on the table, went out, and stood in the stairwell for a long time. He did not cry. It was something more physical, as though someone had pulled something out of his chest.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">Tsoi was his only evidence. Proof that a young Soviet person could live without lying.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">Misha was twenty-two. On paper, he studied mechanical engineering at the Leningrad Institute of Technology. In reality, his entire education took place in three places: a Sony Walkman his cousin had brought back from Finland, the semi-underground shows on Vasilyevsky Island, and every unauthorized Aquarium performance “rocking” the Leningrad Youth Palace. His father was a Communist Party member and an engineer. Whenever he said at dinner, “This Western musical garbage is corrupting you,” Misha thought: that tractor engine you designed hasn’t gone into production in seventeen years. Who exactly is corrupting whom?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">He was not an anti-Soviet dissident. He simply felt that this world was unreal. Television announced that production targets had been exceeded. The shops had no meat. Newspapers said imperialism was collapsing. Every cassette he wanted to hear had been smuggled in from an imperialist country. At school, they said Soviet youth were the most idealistic young people in the world. Every idealistic young Soviet person Misha knew was trying to save enough foreign currency to go to Warsaw and buy cut-out tapes.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">In 1989, he formed a band with two friends. Sasha, the guitarist, was a welder at the Baltic Shipyard. Igor, the drummer, sorted parcels on the night shift at the post office. That post office was probably the most poorly supplied institution in the Soviet Union, yet every smuggled tape in the city had been “handled” by Igor somewhere among its parcels. They had no bassist, because they could not find a working bass guitar anywhere in Leningrad. They rehearsed in Sasha’s sixth-floor apartment, stuffing quilts into the windows—not because they feared the KGB, since it was 1989, but because the neighbors would report the noise to the police.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">They called their band Empty Shelves. Their first original song was called “Queue.” Its lyrics were just four lines: “Queue for butter. There is no butter. Queue for hope. There is no hope. Keep queuing, because what else can you do?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">Misha never thought he was doing politics. He was only putting what he saw outside his window into songs. Then he discovered that in the Soviet Union, simply refusing to lie meant you were already doing politics.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="9">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="10">Spring 1991. Radio stations began playing songs that had previously circulated only underground. DDT, banned just the year before, actually appeared on state television. One day Igor came running over, excitedly waving a newspaper. “Look! <i>Komsomolskaya Pravda</i> interviewed Boris Grebenshchikov!” <i>Komsomolskaya Pravda</i>. Interviewing the lead singer of Aquarium. Reality was more psychedelic than any drug.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="11">But Misha was wary. He had never trusted anything handed down from above, even when what they handed down was something he used to hide beneath his bed. He had an instinct: just because a system lets you listen to rock does not mean it has changed. Perhaps it needs your help to look as though it has. During rehearsal he told Sasha, “I don’t trust this glasnost. I think they’re putting us on display.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="12">“Being an exhibit is better than being an enemy. Do you know how many years they could have given us for rehearsing here this time last year?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="13">Misha had no answer.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="14">He did not trust the regime. He did not trust reform either. He trusted only Tsoi, and Tsoi was dead. A few months before his death, Tsoi had written a song called “Changes,” with the line “Our hearts are waiting for change.” Young people across the Soviet Union carved the words into school desks, stairwell walls, even the doors of military trucks. But Misha felt no one had really understood the song. It was not an optimistic song. When Tsoi sang of “change,” he was not expressing anticipation. He was saying: we have waited so long. Will we ever live to see it?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="15">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="16">August 19, 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="17">When news of the coup reached Misha, he was in the sorting room at Igor’s post office, going through a parcel sent from Helsinki. Inside was a newly pressed death-metal demo. Igor waved and said he could have it. Then he said, “Have you heard the radio? There’s been a coup.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="18">Misha’s first reaction: fuck. His second: are we still rehearsing that evening? His third: I’m going out into the streets.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="19">On the evening of August 20, he went with Sasha and Igor to Palace Square. It was full of people. They had not been organized by the government. They were not marching. They were simply standing there. Thousands of people, some holding candles, some holding handwritten scraps of paper. Someone was singing an Aquarium song. Someone was shouting, “No tanks.” A woman in her forties—the sort of Soviet auntie who had spent half her life queuing—held a piece of cardboard with words written in fountain pen: “Communism in our lifetime. That was their promise. What did they give us?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="20">Misha looked at the woman. Suddenly he thought: my mother has never written anything on a sheet of paper. She has never in her life written anything on a sheet of paper.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="21">Then he heard a guitar.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="22">Someone had brought a six-string. A small group gathered, and someone began playing a Kino song. Not “Changes,” but “Blood Type”: “My blood type is on my sleeve, my number stamped on my arm.” Misha sang along. As he sang, he discovered he was crying. At the time he could not understand why. Was it happiness? The woman’s cardboard sign? Because Tsoi had died without seeing this day?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="23">He felt it was none of those things.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="24">Only later did he understand: this song used to be sung underground, in Sasha’s apartment with quilts blocking the windows. Now it was being sung in a square, surrounded by strangers, with no one afraid and no one hiding. He had cried because the conditions for singing it had changed, not because of the words. The song itself was the same. Once it had needed to be hidden. Now it did not. In that moment, Misha knew that a world which required you to hide your music might really be coming to an end.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="25">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="26">August 21, 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="27">The coup failed. The three of them watched the news on a fourteen-inch black-and-white television in Igor’s dormitory. The coup committee had dissolved. Tanks were withdrawing from Moscow’s streets. Yeltsin had signed an order suspending the activities of the Russian Communist Party. The leaders of the Soviet Communist Party were being arrested.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="28">Sasha took the remote and changed the channel. It was not another Soviet station, but a Western MTV tape playing on a VCR stolen back from Helsinki. On the screen was Nirvana’s “Smells Like Teen Spirit.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="29">“Lenin would die of rage all over again.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="30">“Definitely. A brain hemorrhage. At the sight of Kurt Cobain’s long hair.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="31">Misha made no joke. He was thinking about a question: now what?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="32">The coup had failed. The Communist Party had been suspended. Everything he had been told all his life he had to believe, and had never believed, was being dismantled alive on television. He ought to be happy. He was happy. But mixed into that happiness was something he could not quite describe: “And then what?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="33">The thing he had rebelled against his whole life was gone. All his songs—the songs he had written hidden in basements, about empty shelves and queuing—had lost their subject. A boxer had spent ten years hitting a punching bag, and suddenly the bag had flown away.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="34">He had always written songs for things that were forbidden. Now nothing was forbidden. Were the songs still real?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="35">“Let’s record a proper EP next week. Nobody’s stopping us now. We can get into a studio.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="36">“We can get into a studio. There’s nothing left to hide. What do we write?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="37">“Write what Tsoi would write if he’d lived to see today.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="38">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="39">December 25, 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="40">The Soviet Union was gone.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="41">Misha sat in front of the same fourteen-inch black-and-white television, watched five minutes of Gorbachev’s resignation speech, then turned to a cassette of Motörhead’s <i>1916</i> he had just acquired. Motörhead had released the album that year. There were only a dozen or so copies in Leningrad, and he had one. He muted the television—whatever that middle-aged man was saying did not matter anyway—and pushed the tape into his Sony Walkman.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="42">In his headphones, Lemmy sang about being sixteen in 1916 and dying on the Somme.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="43">Then he thought: my grandfather died on a battlefield too. He fell in Berlin in 1945. He was nineteen, a Hero of the Soviet Union. His medal hangs in my father’s living room. Now the country he died for in Berlin has signed a piece of paper and disappeared. Not because it lost a war, but because it no longer wanted to exist.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="44">Misha switched off Motörhead, picked up a pen, and found his Moleskine notebook. Imports of such things had still been banned in the Soviet Union the year before. A Finnish girl had slipped it to him when she came to the Leningrad rock festival. He wrote a line in it:</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="45">“They spent seventy-four years building a house with no foundations. Then everyone moved in and pretended it would never fall. It fell. We dance on the ruins—not in celebration, but because what else can you do but dance?”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="46">Misha’s song would eventually be called “The Finnish Girl’s Notebook.” Thirty years later, his daughter would find a restored version on YouTube, open the comments, and discover that someone in a Ukrainian bomb shelter was listening too.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="47">But that was later.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="48">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="49">After the dissolution, Misha did not become anyone remarkable. He was not Yeltsin, not Berezovsky, not an oligarch harvesting wealth from the ruins of the old Soviet Union. He simply kept doing what he had always done: writing songs in rehearsal rooms and touring Europe. No one stopped him anymore.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="50">It took him a long time to understand that his generation’s good fortune was not that they had “won.” It was that the thing they needed to resist had fallen by itself before it could bring them down. He had not spent half his life, as his father had, drawing blueprints for a country that no longer existed. In a sense, his father’s life had been part of that building with no foundations. Misha no longer had to live inside it. This was the greatest and cruelest piece of good fortune separating him from the Andreis of the world.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="51">He had not become braver. He had simply lived long enough, and he had always had a guitar in his hands.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="52">Those songs once had to be hidden. Later, they did not. Later still, Misha grew old. When he went to his son’s school for a parents’ meeting, he heard two children in the corridor singing “Blood Type” on a karaoke app. They did not know what the song had once meant. They just liked the melody.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="53">Misha stood in the corridor for three seconds.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="54">He did not cry. It was neither sentiment nor sorrow.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="55">It was a feeling he could not describe even to himself: the words you once needed courage to say had become a melody they could sing without thinking. You thought you had lost. You were only waiting.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="56">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="57">(The end)</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

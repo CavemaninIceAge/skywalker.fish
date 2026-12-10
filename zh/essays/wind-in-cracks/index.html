@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>缝里的风 · 于天行</title>
+    <meta name="description" content="——一个海军科研人员的四十年2043年12月，青岛。陆维明站在海军潜艇学院的旧教学楼前，看工人把“听党指挥 能打胜仗”的红字横幅从门楣上卸下来。那幅字他看了三十…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/zh/essays/wind-in-cracks/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/wind-in-cracks/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/wind-in-cracks/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/wind-in-cracks/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="缝里的风 · 于天行" />
+    <meta property="og:description" content="——一个海军科研人员的四十年2043年12月，青岛。陆维明站在海军潜艇学院的旧教学楼前，看工人把“听党指挥 能打胜仗”的红字横幅从门楣上卸下来。那幅字他看了三十…" />
+    <meta property="og:url" content="https://skywalker.fish/zh/essays/wind-in-cracks/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="于天行的照片" />
+    <meta property="article:published_time" content="2026-06-02" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/zh/essays/wind-in-cracks/#article","url":"https://skywalker.fish/zh/essays/wind-in-cracks/","mainEntityOfPage":"https://skywalker.fish/zh/essays/wind-in-cracks/","headline":"缝里的风","name":"缝里的风","description":"——一个海军科研人员的四十年2043年12月，青岛。陆维明站在海军潜艇学院的旧教学楼前，看工人把“听党指挥 能打胜仗”的红字横幅从门楣上卸下来。那幅字他看了三十…","datePublished":"2026-06-02","inLanguage":"zh-CN","genre":"小说","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/zh/#essays","name":"随笔 · 于天行","url":"https://skywalker.fish/zh/#essays"},"workTranslation":{"@id":"https://skywalker.fish/en/essays/wind-in-cracks/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"于天行","item":"https://skywalker.fish/zh/"},{"@type":"ListItem","position":2,"name":"缝里的风","item":"https://skywalker.fish/zh/essays/wind-in-cracks/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="Skip to content">跳到正文</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/zh/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="Tianxing Yu">于天行</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="主导航">
+          <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+          <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+          <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+          <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="选择语言">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="true" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="false" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="Menu">菜单</summary>
+            <nav data-nav="" aria-label="主导航">
+              <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+              <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+              <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+              <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="zh"><div class="article-page shell"><a class="back-link" href="/zh/#essays" onclick="leaveEssay(event)">← 返回随笔</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">小说</p>
+        <h1>缝里的风</h1>
+        <p class="essay-date"><time datetime="2026-06-02">2026年6月2日</time></p>
+        <div class="reading-controls" role="group" aria-label="阅读方式">
+    <button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('original')">原文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('translation')">译文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">对照</button>
+  </div>
+      </header><p class="translation-note">中文原文</p><div class="essay-body" lang="zh-CN">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">——一个海军科研人员的四十年</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">2043年12月，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">陆维明站在海军潜艇学院的旧教学楼前，看工人把“听党指挥 能打胜仗”的红字横幅从门楣上卸下来。那幅字他看了三十二年——1987年他入学第一天就挂在那里，1995年他回校任教时换过一次新的，2014年他当上动力系主任时又换了一次。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">现在工人用小刀把两面胶一层层刮掉，露出底下褪色的白瓷砖。瓷砖上有一个印子——不是标语留下的，是更早的年代，这里挂着另一种标语。不记得上面写的什么了，只记得有“国防”和“现代化”这两个词，其余的被时间擦掉了。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">他今天来办退休手续。六十二岁，可以退了。人事处的年轻姑娘在系统里找不到他的名字——不是系统坏了，是旧系统已经停用三个月了，新系统还没把他的档案迁过来。国防部正在更名为国防与海洋事务部，海军、陆军、空军都在重新整编；所有副军级以下的技术干部档案全部卡在过渡期。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">“陆老师，您的档案现在只能查到电子版的一些片段，新的军官编号那边没传过来——要不您改天再来。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">“没关系。我不急。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">他走出教学楼，站在校园里的水泥路上。三十二年前，这条路还是煤渣路。现在铺了柏油，路边种了一排樱花——2018年校庆的时候日本人送的。他当时是动力系副主任，在欢迎晚宴上跟一个日本海上自卫队的退役技术官敬了酒。那个日本人说，我们两国的潜艇螺旋桨都偏大偏重，这是共性问题。陆维明说，我们的材料不如你们，什么共性也补不上。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">那个日本人没接话。陆维明也没再说。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="9">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="10">1995年，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="11">陆维明24岁，从哈工程舰船动力系研究生毕业，分配到海军潜艇学院动力教研室当助教。他当时信。信的方式不是一个喊口号的军人——他不是军人，是文职。他信的方式更安静：他相信只要材料到位、工艺到位、时间到位，中国的潜艇终有一天不需要在水下比美国人大声。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="12">教研室主任姓孟，是个五十多岁的退伍海军上校。孟主任当年在核潜艇上服役，右耳听力受损——核潜艇舱里的噪音太大。他说话的时候总是侧着左边身子，把好耳朵对着你。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="13">“小陆，你是哈工程学出来的，我问你一个问题。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="14">“主任您说。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="15">“中国的潜艇螺旋桨，为什么就是比美国的吵。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="16">“叶片曲面的数控加工精度不够。德国的五轴联动机床对我们禁运，日本的二手也不敢卖给我们。国产的机床能做到七轴，但精度差了大约零点零二毫米——”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="17">“零点零二。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="18">“对。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="19">“零点零二毫米，就这么点，决定了我们的潜艇在声纳上比美国人大十五分贝。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="20">“对。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="21">孟主任把好耳朵转过去，看了一会儿窗外。“小陆，你这一辈子，如果能把这零点零二变成零点零一，你就对得起这个国家了。你就算只做成了这一件事。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="22">陆维明在潜艇学院的第一个五年里做了一个决定：不去做任何需要写“假设国产材料达到进口同等水平”的方案。他做的每一个方案都是基于国内能实际采购的最好的材料和设备——这意味着他的方案在一开始就不如德国的方案、不如日本的方案、不如美国人卖给澳大利亚的方案。这不是他不努力，是零点零二毫米的差距，在整个工业体系里是一道墙。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="23">他接受了这道墙。但他接受不了另外一件事：每次开评审会，总有其他课题组的人写方案的时候写“国产XX已达到国际先进水平”。陆维明有时候太清楚国际先进水平是什么——他一直在查公开文献，美国人去年那一代七叶大侧斜螺旋桨的噪声水平比我们低了整整一代。不是追不上，是还没追上。但你不能在评审会上说“还没追上”。你要说“正在接近”。从“正在接近”到“已经达到”，只差写报告的笔一抬。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="24">他没有抬那支笔。这让他成了所里不太合群的人。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="25">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="26">2008年，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="27">陆维明37岁，副教授。他和学院的讲师沈瑜结婚了。沈瑜教政治理论课，但她的研究兴趣是中国近代科学教育史——她花了很多年在档案馆里翻1950年代苏联援华专家的笔记。那些苏联专家走的时候把笔记留下了，有些段落是用铅笔写的，纸已经脆了。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="28">她有一次把一段翻译给陆维明听。那是1958年的一个苏联船舶动力专家写给莫斯科的报告草稿，没有发出去，因为中苏关系在那个秋天裂了。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="29">“中国人学得很快。但他们被一个我无法描述的问题困住了——他们不敢告诉我们哪些地方他们听不懂。他们会在会上一致通过，说‘完全理解了’。然后我们走到车间，发现图纸被理解错了。不是他们笨，是他们被要求‘必须理解’。你必须理解，所以我们来了；他们说理解了，我们走了；图纸永远差一点。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="30">陆维明听完了，很久没说话。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="31">沈瑜说：“跟你每天经历的事情一样。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="32">他说：“不一样。我们不是‘不敢说听不懂’。我们是‘不能说你给的东西不够好’。如果你说的是苏联的设备有毛病，那就是政治问题——苏联是我们的老大哥。如果你说是国产替代不过关，那也是政治问题——国产替代是军委的战略。所以我们只能说‘正在改进中’。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="33">“那你每天在做什么。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="34">“在‘正在改进中’的缝隙里，做真的改进。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="35">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="36">2021年，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="37">陆维明50岁，正教授，动力系主任。他们的儿子陆晓在北京上大学，大三，新闻系。陆晓不怎么回家——不是关系不好，是他很忙。陆维明知道他儿子在做什么。不是通过电话，是通过网上的公开报道。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="38">这一年，陆晓因为参与一份独立学生刊物的编辑被学校约谈。没有开除，没有处分，“思想教育”。陆维明和沈瑜去北京接他。陆晓瘦了很多，但不蔫。他见到父母说的第一句话是：“爸，我没做错事。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="39">“我知道。你没有做错事。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="40">他们去吃了涮羊肉。陆晓一直在说话——关于他采访过的那些被拆迁户，关于那份刊物被定性为‘非法出版物’的依据是哪一条法规，关于他们查过的档案。沈瑜一直听着。陆维明也在听，但他同时在想一件事：他儿子做的事跟他在潜艇学院做的事，在体制眼里是一样的——都是在“好的”和“存在的”之间，选择了前者而不是后者。区别只是他的战场是一个公差零点零二毫米的螺旋桨，他儿子的战场是一个不承认某些法规不合理的事实审查。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="41">他送陆晓回宿舍的时候，在楼下站了一会儿。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="42">“你知道你爷爷当年怎么看我学动力工程的吗。他说‘你学生产这些玩意的啊’。我说是。他说‘那你这辈子有得忙了’。——你爷爷也问过我差不多的问题，他只问了那一句。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="43">陆晓看着路灯。“我没想过不当记者。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="44">“嗯。你好好当。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="45">“你们那个螺旋桨现在怎么样了。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="46">“十年前差零点零一五。现在差零点零一。还有零点零一。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="47">“那等你追上了，你们赢了。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="48">“不，追上了说明国家能造好的螺旋桨，但是不代表别的。我们差的不止螺旋桨。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="49">这是他第一次在儿子面前说出这句话。陆晓没有接，只是看着他。路灯底下他们两个人，一对不会互相撒谎的父子，站在北京冬夜的楼下。陆晓把围巾牵了牵。“你进去吧爸，外面冷。下次跟我说说你是怎么开始不想做螺丝钉的。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="50">陆维明没有回答。他回家了，当天晚上没睡好。他想起沈瑜给他读的那份苏联笔记。“他们不敢告诉我们哪里听不懂。”那行铅笔字，现在不是铅笔画在纸上，是他的儿子一个人站在楼梯间门口的风里。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="51">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="52">2031年，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="53">陆维明60岁。陆晓在狱中。两年刑期，罪名被写进了新修订的某安全条款。沈瑜每周写一封信，从来不被投递出去。她把它叠成一个小三角放在她桌子的抽屉里，说先替他们保管着。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="54">陆维明每周去潜艇学院的消声水池实验室继续做螺旋桨噪声测试。七叶大侧斜，数控加工，国产五轴机床。最新的测试数据：噪声比美国同代低了两分贝。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="55">两分贝。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="56">他一个人站在消声水池边，看着水面上倒映着的池壁灯光。四十年，零点零二毫米变成了负两分贝。超越。这是超越。他应该高兴。他所有的学生都发来贺信，说陆老师你做的。孟主任如果活着该多好。老主任二十年前肺癌走了。右耳的噪声不知是潜艇给他的还是世界给他的。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="57">陆维明在水池前掉了泪。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="58">不是因为高兴，不是因为难过。是那零点零二的终点这么安静。甚至没有庆功会——现在整个海军都在忙别的事。关于南边的局势。关于国防预算该砍还是该加。关于明年换届谁上去。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="59">一艘核潜艇，全世界最安静的螺旋桨，而他的儿子在另一堵墙里。同一面墙，装不下了两种人。一种人把噪音降到比美国低，另一种人把他送进一堵墙。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="60">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="61">2042年6月，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="62">过渡政府成立半年后，陆晓获释。他是首批被平反的政治犯之一。陆维明去接他，发现自己的头发全白了，而陆晓的也差不多。监狱使一个人五年老了十五年。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="63">陆晓出来先抱沈瑜。然后他退后一步，看着陆维明。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="64">“爸，你螺旋桨追上了。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="65">“追上了。你入狱那年就追上了。比美国人安静了两分贝。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="66">“两分贝。值得么。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="67">陆维明没有在当天回答。那晚他们在家吃了一顿饭，沈瑜做了陆晓小时候最爱吃的糖醋排骨。洗碗的时候，陆晓接过他手里的碗。“你一直没回答我。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="68">“没有值不值得的问题。我做了一件事，你是另一件事。我们俩都没做错。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="69">“不一样。你做的是对的事。不管那个体制怎么样。你做的是对的事。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="70">“你也做的是对的事。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="71">“我做错了。不是发刊错了，是我以为能改得动。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="72">陆维明把碗搁在水槽边，看着陆晓。他想跟他说：你二十二岁在路灯下不这么想，你二十二岁的时候在风里跟我说你没做错事，那时候你觉得你能改得动。他们把你改了，你没改他们。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="73">他想说。但他没说。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="74">他只是把儿子的碗接过来又冲了一遍。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="75">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="76">2043年12月，青岛。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="77">现在。潜艇学院那幅标语被撤下来了。没人知道以后挂什么。陆维明在退役时拿到一份新的退休金核定表——不是红色的那种，是电子版打出来的，没有五角星抬头，用的是新的海洋与国防事务部的标准格式。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="78">他交回了他的工作证、实验室门禁卡、保密资格证书。行政人员把他交过来的东西放在一个牛皮纸袋里，说“陆老师您还有什么需要处理的事需要我帮您去做的吗”。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="79">他说没有。然后说：</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="80">“一共有四种型号的螺旋桨是我手上改过的。有两个型号的档案里最后测的数据有一点保守，我前阵子重算了一下——”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="81">“陆老师对不起，系统现在不让我调那些档案。档案归新的保密条例管——”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="82">“够了。不调了。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="83">他在校园门口站了很久。那棵他1987年进校就认识的银杏树还在，光秃秃的。青岛冬天的海风吹过来，盐味和柴油味混在一起。军港里的船在换涂装——原来的“中国人民解放军海军”正在一艘一艘改成“中国海军”。一面面的旗降下来，一面面的新旗升上去。不是改朝换代，不是革命，不是任何历史书上写的那种大日子。是某种更微妙的——一个旧名字换了一个少了一个词的新名字。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="84">过渡政府的国防部长上个月在记者会上说：“中国海军将不再是某一党派的军队，而是全体中国人民的海军。”潜艇学院的政委听到这句话的时候，正在填他调岗到地方岗位的表格。他填了一个小时，然后放下笔，去抽烟了。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="85">陆维明走回家。沈瑜在厨房里熬鱼汤。收音机在放新闻，新的宪法修正案开始征求意见。陆晓在客厅的沙发上睡着了——他在给新成立的独立新闻社写稿子，已经熬了三个通宵。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="86">陆维明坐在餐桌前，从口袋里掏出一个东西。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="87">一把车间钥匙。上面用胶带贴了一个标签，标签上是他的笔迹：“7号消声水池。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="88">他拿着这把钥匙坐了很久。几年前他最后一次走进那间池子，四面墙内都没有人，所有的声波都沉进水下。他听见的不是泵，不是轴承，不是他改过五十次的叶片。他听见的是他儿子在风里的那句话。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="89">“下次跟我说说你是怎么开始不想做螺丝钉的。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="90">他把钥匙留在餐桌上。鱼汤开了，沈瑜在叫他。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="91">一把钥匙解不开一场风。但风停的时候，他还在。他不是螺丝钉。他是一颗自己选了木头的楔子——用了四十年，楔在了那面墙上最不显眼的那条缝里。墙没有倒。但墙在裂，缝里灌进来了一点点风。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="92">他拿起钥匙又放下，朝沈瑜走去。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="93">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="94">（全文完）</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="Tianxing Yu">于天行</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="Back to top ↑">回到顶部 ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

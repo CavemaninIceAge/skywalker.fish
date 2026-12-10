@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>Who Did Not Come · Tianxing Yu</title>
+    <meta name="description" content="—Thirty years in the life of a Tajik teacher of Russian December 25, 1991. Dushanbe. Gulnora Nazarova, forty-one, was filling in her attendance register…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/en/essays/who-did-not-come/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/who-did-not-come/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/who-did-not-come/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/who-did-not-come/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="Who Did Not Come · Tianxing Yu" />
+    <meta property="og:description" content="—Thirty years in the life of a Tajik teacher of Russian December 25, 1991. Dushanbe. Gulnora Nazarova, forty-one, was filling in her attendance register…" />
+    <meta property="og:url" content="https://skywalker.fish/en/essays/who-did-not-come/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="Photo of Tianxing Yu" />
+    <meta property="article:published_time" content="2026-09-02" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/en/essays/who-did-not-come/#article","url":"https://skywalker.fish/en/essays/who-did-not-come/","mainEntityOfPage":"https://skywalker.fish/en/essays/who-did-not-come/","headline":"Who Did Not Come","name":"Who Did Not Come","description":"—Thirty years in the life of a Tajik teacher of Russian December 25, 1991. Dushanbe. Gulnora Nazarova, forty-one, was filling in her attendance register…","datePublished":"2026-09-02","inLanguage":"en","genre":"Fiction","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"Tianxing Yu","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/#essays","name":"Essays · Tianxing Yu","url":"https://skywalker.fish/#essays"},"translationOfWork":{"@id":"https://skywalker.fish/zh/essays/who-did-not-come/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tianxing Yu","item":"https://skywalker.fish/"},{"@type":"ListItem","position":2,"name":"Who Did Not Come","item":"https://skywalker.fish/en/essays/who-did-not-come/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="跳到正文">Skip to content</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="于天行">Tianxing Yu</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="Main navigation">
+          <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+          <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+          <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+          <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="Choose language">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="false" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="true" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="菜单">Menu</summary>
+            <nav data-nav="" aria-label="Main navigation">
+              <a href="/#about" data-home="#about" data-i18n="navAbout" data-alt="关于">About</a>
+              <a href="/#projects" data-home="#projects" data-i18n="navProjects" data-alt="项目">Projects</a>
+              <a href="/#essays" data-home="#essays" data-i18n="navEssays" data-alt="随笔" aria-current="page">Essays</a>
+              <a href="/#contact" data-home="#contact" data-i18n="navContact" data-alt="联系">Contact</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="en"><div class="article-page shell"><a class="back-link" href="/#essays" onclick="leaveEssay(event)">← Back to essays</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">Fiction</p>
+        <h1>Who Did Not Come</h1>
+        <p class="essay-date"><time datetime="2026-09-02">Sep 2, 2026</time></p>
+        <div class="reading-controls" role="group" aria-label="Reading mode">
+    <button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('original')">Original</button><button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('translation')">Translation</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">Compare</button>
+  </div>
+      </header><p class="translation-note">English translation</p><div class="essay-body" lang="en">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">—Thirty years in the life of a Tajik teacher of Russian</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">December 25, 1991. Dushanbe.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">Gulnora Nazarova, forty-one, was filling in her attendance register at the kitchen table. It was the last day of term. She had to add up everyone’s absences and enter the totals in the final column.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">A shipping container stood in the courtyard. A green railway container, three tons, there since last week. Maria Semyonovna’s son had come from Novosibirsk. Mother and son had spent a week loading it. This afternoon they finished. The things that would not fit stood beside it: a sewing machine, a chair, ten volumes of Pushkin.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">Snow was falling in Dushanbe. Here it melted as soon as it touched the ground. The spines of the Pushkin volumes were already wet.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">Maria Semyonovna was upstairs watching television. When Gulnora went up, Gorbachev had already begun reading, in the language Gulnora had taught for twenty years. Maria Semyonovna sat on a chair that had not gone into the container. There was nothing left in the room but the television and the chair. Tomorrow the television would belong to a neighbor too.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">By the time the flag came down over the Kremlin, Dushanbe was completely dark.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">Maria Semyonovna said, “Well, that settles it. Now they’re both gone.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="9">1961. A village near Kulob.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="10">Gulnora was eleven. Her grandmother was sixty, could not read, and had a scar on her face.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="11">The scar dated from the late 1920s. That year Soviet officials had come to the village and told the women to burn their veils. Her grandmother burned hers. So did her grandmother’s younger sister. Three months later, her husband’s brother stoned the sister to death beside an irrigation canal. The mark on her grandmother’s face was from that same day. The man throwing stones at her had missed his aim.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="12">So for her grandmother, the Soviets were not something far away in Moscow. They were the thing that had kept her alive.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="13">The village school had a Russian teacher, Maria Semyonovna, twenty-nine, from Leningrad. In 1942, when she was ten, she and her mother had escaped across the ice of Lake Ladoga, then traveled a month by train to Stalinabad. Her mother fell ill on the train and died three weeks after they arrived. Maria grew up in an orphanage, graduated from teacher training, and was assigned to teach Russian in a village near Kulob. She had never returned to Leningrad. She said there was nobody left there.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="14">Maria Semyonovna taught them to recite Pushkin’s “Winter Evening.” “The storm shrouds the sky in darkness, whirling up great eddies of snow.” Gulnora learned it quickly. She had never seen snow like that. Winter in Kulob was gray, not white. When she recited it, she could not picture it, so she imagined a very big dust storm.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="15">That November, Stalinabad was renamed Dushanbe. Maria Semyonovna wrote the new name on the blackboard and said, “You’ll go to teacher training here.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="16">Gulnora’s father said girls did not go.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="17">Maria Semyonovna brought the collective farm chairman to their house. The chairman sat for an hour and smoked half a pack of cigarettes. In the end, her father said all right.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="18">The Soviet state had argued with her father on her behalf. She had won.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="19">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="20">September 1980. Nurek.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="21">Gulnora was thirty, teaching Russian at Dushanbe’s Secondary School No. 41. Her husband, Davlat, was an engineer at the Nurek hydroelectric plant and came home once a week. That year the dam was completed: three hundred meters high, the tallest in the world.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="22">Davlat took her to see the turbine hall. Pointing to the humming machinery, he said the electricity generated here went to Uzbekistan, to all of Central Asia, to her classroom. He was proud when he said it. She was proud too. Her son was two, her daughter still in her belly. She had a two-room apartment in Dushanbe, a balcony with a view of the mountains, and a class of thirty-two students.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="23">At home they spoke Russian. Davlat had gone to university in Moscow, and their Tajik was not the same: his came from the Nurek mountains, hers from Kulob, and it was hard for the children to follow. Russian was the road in between, equally wide whoever traveled it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="24">In October her class went to the Vakhsh Valley to pick cotton. It was the same every year from September to November: the whole school moved to the cotton fields, teachers included. On cotton-picking days the attendance register was blank. Nobody was absent. The entire school was elsewhere.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="25">Later, she thought those might have been the best years of her life. The state gave her electricity, gave her an apartment, gave her a class, and made her students kneel in the fields for two months every year. Back then she saw no contradiction between those things. Back then she did not think she had to choose.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="26">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="27">July 1989. Dushanbe.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="28">Tajik became the state language. A directive reached the school: Russian lessons were to be reduced from six periods a week to four. During the departmental meeting, Safar, the Tajik teacher, patted her shoulder and said, Don’t worry. There are still four.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="29">She was not worried. She was worried about other things. When school began in September, a girl with a Russian name did not come. The girl’s mother came to collect her records and said they were moving to Samara. She did not look at Gulnora as she said it. Gulnora drew an “A” in the register. Absent.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="30">On the afternoon of February 12, 1990, she walked home from school past the square in front of the Central Committee building. It was full of people, all young, all Tajik. Someone was shouting that Armenians had taken their apartments. She did not know which Armenians or which apartments. In the crowd she saw Rahim from her class: fifteen, third row, poor at Russian composition, good at mathematics. He had a stone in his hand. He threw it at a bus.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="31">The next day, eleven of her thirty students came. She drew nineteen “A”s.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="32">On the third day, Rahim’s father came to the school. He had not come for records. He asked if she had a photograph of Rahim. They had none at home of him alone. She found the class photograph, cut Rahim out, and gave him to his father. In Rahim’s column in the attendance register she drew an “A,” then did not know on which day she should stop.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="33">In March, parents with Russian names came one after another to collect records. Of thirty-two names, seven were gone. All Russian names.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="34">Maria Semyonovna was fifty-eight that year. She had retired three years earlier but still taught as a substitute. After March, only two Russian teachers remained in the department: Maria and Gulnora. Maria Semyonovna said, “It was like this when I arrived in 1942. The railway station was full of boxes. Only the direction was reversed.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="35">Later she understood something: there was no column in an attendance register labeled “The country is gone.” There was only “A.” History was not on television. History was who did not come.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="36">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="37">December 25, 1991.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="38">Now. Now Maria Semyonovna sat on a chair, with nothing left in the room.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="39">She was fifty-nine. Her son Alyosha was an engineer in Novosibirsk. Since the August coup he had called three times and said, Mum, you have to leave. She said, Where am I supposed to go? Alyosha said, Come here. She said, I’ve never been to Novosibirsk. Alyosha said, Mum, you’ve never been anywhere else either.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="40">She was evacuated twice in her life. The first time was from Leningrad, aged ten, sitting in a truck crossing Lake Ladoga. The truck ahead fell through a hole in the ice. The second time was from the Soviet Union, aged fifty-nine, sitting on a chair watching television. Neither time did anybody ask her.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="41">In September Leningrad had been renamed Saint Petersburg. She saw it in the newspaper, cut out the item, and slipped it inside volume one of Pushkin. In December the Soviet Union disappeared. That was what she meant by “they’re both gone.” She was a Leningrader and a Soviet citizen. By this evening, both words were in the past tense. She was going to a city she had never visited, to become something she had never been: a Russian.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="42">Gulnora asked her what she would do with Pushkin.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="43">“Too heavy. The container only holds three tons. Books weigh the most.” She glanced at the television. “You take them. You still have those four lessons to teach anyway.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="44">Gulnora carried the ten volumes downstairs. Their spines were wet. She put them on her own kitchen table beside the attendance register. She had not yet finished the final column.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="45">She sat down and counted. In September 1989 this class had thirty-two names. Today she counted nineteen. Of the thirteen missing, eleven had Russian names and had left. One was a girl who had married. One was Rahim. She had not stopped marking him absent until June.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="46">The television was showing the tricolor. She closed the register.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="47">The next morning the container was taken away. Maria Semyonovna rode to the airport in Alyosha’s car without looking back at the building. Standing on the balcony, Gulnora saw that the chair that would not fit was still in the snow. By noon the chair was gone too. Someone had taken it.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="48">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="49">May 1992. Dushanbe.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="50">Two squares. The president’s people were in Freedom Square; the opposition was in Martyrs’ Square. Martyrs’ Square was the one where Rahim had thrown the stone, renamed for the people who died in February 1990. A few streets separated the two squares. Each held rallies for two months. In May they began shooting at one another.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="51">The school closed on May 10. There was no announcement. She simply arrived that morning to find the door locked, and the old gatekeeper sitting outside. Go home, Teacher Gulnora, he said. Today is not a day for lessons. She asked when it would be. The old man said, How should I know?</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="52">Davlat was in Nurek. He had not come home. The dam was still running. On the phone he said that people from both sides had come to the dam, all carrying guns, all asking whose dam it was. He told them: The dam belongs to electricity. Whoever opens fire will have no power at home. Both sides left. The dam did not care who was on top.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="53">On December 10, men from Kulob entered the city. They called themselves the Popular Front. The next day, the knocking began at the doors of Pamiris and people from Gharm.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="54">A checkpoint appeared at the end of the street. The men there looked at her papers, turned to the page listing her birthplace, Kulob, and said, Sister, you’re one of us. Go ahead. For the first time in her life, being born in Kulob had made her safe. One of us. She had taught Russian for twenty years and had never taught those words from a textbook.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="55">Niso Shakirova taught mathematics at their school. She was a Pamiri from Khorog and had taught for fourteen years. On December 14 she did not come to school. The school was half open, half closed then; whoever turned up was enough. On the fifteenth she did not come. On the sixteenth Gulnora went to her apartment, fourth floor. The door was open. Nobody was inside. Everything was still there, and her attendance register lay on the table. A neighbor said that the night before, a car with no license plates had come.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="56">Gulnora took Niso’s attendance register home and placed it beside her own, beside Pushkin. Thirty-one names, in Niso’s handwriting. She turned to the last page. There was no column for the teacher. She did not know where to put the “A.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="57">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="58">September 1993. Dushanbe.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="59">School reopened. Four girls came to her class. In 1989 there had been fifteen.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="60">The other girls were all at home. Some were married, at sixteen or seventeen. Some fathers said that with things as they were, it was unsafe for girls to go out. Some said that with things as they were, what was the use of learning Russian? She went from house to house. Some fathers let her in; some did not. The collective farm chairman was gone. Nobody accompanied her to sit for an hour and smoke half a pack of cigarettes.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="61">Only then did she understand: the thing that had argued with her father for her in 1961 was truly gone.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="62">Her daughter Zarina married in 1999, at eighteen, just after finishing secondary school. Gulnora did not object. She wanted to, but she could not think of a reason. She wanted to say, You can go to teacher training. But if you graduated and became a teacher, a month’s salary would not buy three kilograms of meat. She wanted to say, Don’t rush. But it was not Zarina who was rushing. It was the life Zarina had to live.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="63">Her son Farrukh went to Moscow in 2000, to work on a building site. There were no building sites in Dushanbe.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="64">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="65">January 2023. Dushanbe.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="66">Gulnora was seventy-three. Davlat had died ten years earlier. The dam was still running.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="67">Her grandson Sukhrob was twenty and going to Moscow, like his uncle. Russia now required exams: to get a work permit, you had to pass Russian, history, and law. He had an app on his phone with a bank of a thousand questions. He came to his grandmother because she was a Russian teacher, because his Russian was poor, because she was the only person with whom he had ever spoken Russian.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="68">He showed her a history question: In what year did the Great Patriotic War end? She said 1945. He said, Grandma, how do you know? She said, The person who taught me Russian came out of Leningrad.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="69">She took Pushkin down from the shelf. Thirty-two years had passed, and the watermarks from that snow were still on the spines. She turned to “Winter Evening.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="70">“Grandma, this isn’t on the exam.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="71">“I know.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="72">“The exam asks things like ‘Please show your papers.’”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="73">“I know. Read this first.”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="74">He read it. Not well. “The storm shrouds the sky in darkness, whirling up great eddies of snow.” He did not know what an eddy was. He had never seen that kind of snow either. In Dushanbe, snow melted as soon as it touched the ground.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="75">She thought of 1961, of herself reciting those lines in a classroom in Kulob, unable to imagine them, imagining a very big dust storm instead. Of Maria Semyonovna writing a new name on the blackboard and saying, You’ll go here. Of the collective farm chairman’s half pack of cigarettes.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="76">The language she had taught all her life had first been a way for people to stay. The last time, it was a way for them to leave.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="77">Sukhrob left in February. In March he sent a photograph from Moscow: the fence around a building site, and beyond the fence nothing could be seen clearly. He said, Grandma, this is it. Eddies.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="78">At seventy-three, she saw the snow from the poem for the first time.</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="79">———</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="80">(The End)</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="于天行">Tianxing Yu</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="回到顶部 ↑">Back to top ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

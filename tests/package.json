@@ -5,7 +5,9 @@
   "description": "Personal website with complete Chinese and English editions",
   "scripts": {
     "test": "node --test *.test.cjs",
-    "check": "node --check ../i18n.js && node --check ../essay-catalog.js && node --check ../app.js"
+    "check": "node --check ../i18n.js && node --check ../essay-catalog.js && node --check ../app.js && node --check ../tools/build.cjs",
+    "build": "node ../tools/build.cjs",
+    "build:check": "node ../tools/build.cjs --check"
   },
   "devDependencies": {
     "jsdom": "^30.0.1"

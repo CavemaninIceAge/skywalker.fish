@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>生日自贺 · 于天行</title>
+    <meta name="description" content="我居然19岁了，18岁生日还历历在目。那天我确诊肺炎重症住院，正是在我的高三。夜间百无聊赖，我猝然在某文学杂志看完一篇题目或许酸臭的文章——《回到故乡才发现，走…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/zh/essays/birthday-self/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/birthday-self/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/birthday-self/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/birthday-self/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="生日自贺 · 于天行" />
+    <meta property="og:description" content="我居然19岁了，18岁生日还历历在目。那天我确诊肺炎重症住院，正是在我的高三。夜间百无聊赖，我猝然在某文学杂志看完一篇题目或许酸臭的文章——《回到故乡才发现，走…" />
+    <meta property="og:url" content="https://skywalker.fish/zh/essays/birthday-self/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="于天行的照片" />
+    <meta property="article:published_time" content="2025-10-01" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/zh/essays/birthday-self/#article","url":"https://skywalker.fish/zh/essays/birthday-self/","mainEntityOfPage":"https://skywalker.fish/zh/essays/birthday-self/","headline":"生日自贺","name":"生日自贺","description":"我居然19岁了，18岁生日还历历在目。那天我确诊肺炎重症住院，正是在我的高三。夜间百无聊赖，我猝然在某文学杂志看完一篇题目或许酸臭的文章——《回到故乡才发现，走…","datePublished":"2025-10-01","inLanguage":"zh-CN","genre":"随笔","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/zh/#essays","name":"随笔 · 于天行","url":"https://skywalker.fish/zh/#essays"},"workTranslation":{"@id":"https://skywalker.fish/en/essays/birthday-self/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"于天行","item":"https://skywalker.fish/zh/"},{"@type":"ListItem","position":2,"name":"生日自贺","item":"https://skywalker.fish/zh/essays/birthday-self/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="Skip to content">跳到正文</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/zh/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="Tianxing Yu">于天行</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="主导航">
+          <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+          <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+          <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+          <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="选择语言">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="true" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="false" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="Menu">菜单</summary>
+            <nav data-nav="" aria-label="主导航">
+              <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+              <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+              <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+              <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="zh"><div class="article-page shell"><a class="back-link" href="/zh/#essays" onclick="leaveEssay(event)">← 返回随笔</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">随笔</p>
+        <h1>生日自贺</h1>
+        <p class="essay-date"><time datetime="2025-10-01">2025年10月1日</time></p>
+        <div class="reading-controls" role="group" aria-label="阅读方式">
+    <button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('original')">原文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('translation')">译文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">对照</button>
+  </div>
+      </header><p class="translation-note">中文原文</p><div class="essay-body" lang="zh-CN">
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="0">我居然19岁了，18岁生日还历历在目。那天我确诊肺炎重症住院，正是在我的高三。夜间百无聊赖，我猝然在某文学杂志看完一篇题目或许酸臭的文章——《回到故乡才发现，走出童年才是不可承受之重》，静谧的夜里，我一时醍醐灌顶、百感交集。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="1">这篇文章以“千六”的返乡之旅为线索，探讨了自己与家人的命运和故乡的意义——故乡不仅是记忆的起点，也是失去与成长的象征。面对加速的时代与消逝的乡土，人必须“活出”自己，从理解故乡中重新理解自我与人生的意义。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="2">文中有一段我至今可以准确背诵的话：</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="3">“地铁里发生口角的大多是没座儿的人，人们常对他们的聒噪回以白眼，却很容易忘记，如果有座位，一切都不会发生……馈赠的两个字：活出。那让我第一次意识到人生可以是一门可能性的艺术，而我可以活成一个不受形容词管辖的‘艺术家’……不自视为受害者、而以幸存者自认……从决心‘活出’的那一刻起，你的敌人便是时间，它浓缩了你的过去和现在，又决定了你的‘后来’”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="4">即便今日在燕园，我也不认为自己是个受命运眷顾的人。我的中考成绩是模考中最差的一次、高考也是，更毋宁提更亲密的人们所熟稔的我初四到高二的一系列抗争。度量优胜，当然可以有许多标度——但在公认的那种标度中，我很少取胜，甚至在那些“you’ve only got one shot”的时刻往往连自己的平均水平都难以实现。在这刚吃完生日蛋糕就来森工总医院拍片确诊的住院第一天，我相当怀疑自己是不是个有后来的人。我特别想争下这口气，哪怕不为后来，只要给初四某事的余波们写上一个漂亮的终章。我想，那个生日我记住的关键词，应当是“活出”与“后来”。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="5">但事实是，我住了一个月的院，寻常的压力们还在，我却似乎离小时候的星空渐行渐远。直到新一年的2月，高考前最后一次确认选科的消息吸引了我的注意，我孤注一掷地把选科改到文科，参加历史类高考。后续的故事或许寻常，在这个全新的领域，我摆脱了钝感，狂飙突进，曲线救国，在今年，神秘而坚挺地混进了北大。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="6">在今天的燕园，我一脚踏入了应许的“后来”，或然沾过命运微弱的薄光。未来应该还有重返理工类的曲线救国任务待定，长路漫漫，万里归途；回望从第一次懵懵懂懂的情愫到而今的生活，层峦叠嶂、重山大江。站在19岁的关卡重读那篇文章，我看见的却是这段：</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="7">“怀念，是关于失去的美学，而‘故乡’或许就是用来失去的——在现实中，也在你的视野中。想给远山的风车加个边框终不可得，但只要你不嫌弃、不畏惧，那个‘千六’总还是找得回。别忘了，是‘活出’前后的‘树林千六’和‘学林教授’一道构成了你看待世界的眼光，而凝视着它们，你也就获得了理解这片土地的门径。”</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="8">我如何理解我亲爱的人们所熟稔的我的一些曲折？也许人生就像上山下山，一时的高低并不重要，本也没人能永远站在那个位置上，更重要的或许是旅途的延伸，以及我们自己的进步、谦卑与真诚。况且一心“活出”的人总能见到“后来”；而只要“不畏惧、不嫌弃”，那个稚嫩的自己也总能找得回。那些时间中的一念念思绪，一道构成了你看待世界的眼光；而凝视着他们，你也就获得了理解生活的门径。</p>
+<p style="line-height:2;text-indent:2em;margin-bottom:1em" data-paragraph="9">祝愿我在北大的第一年开开心心、万事胜意！</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="Tianxing Yu">于天行</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="Back to top ↑">回到顶部 ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

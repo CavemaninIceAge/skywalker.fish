@@ -1,0 +1,30 @@
+# skywalker.fish is public. Search engines and AI assistants are welcome to read and cite it.
+# A summary for AI assistants: https://skywalker.fish/llms.txt
+
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Baiduspider
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: MistralAI-User
+Allow: /
+Disallow: /essays/
+Disallow: /tests/
+Disallow: /tools/
+Disallow: /their-ink/
+
+Sitemap: https://skywalker.fish/sitemap.xml

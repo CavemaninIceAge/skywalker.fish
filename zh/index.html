@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>于天行（Tianxing Yu）· 北京大学</title>
+    <meta name="description" content="于天行（Tianxing Yu）的个人网站。北京大学 2025 级本科生，关注金融学与计算机科学。这里有个人介绍、项目、中英双语随笔和联系方式。" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/zh/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="于天行（Tianxing Yu）· 北京大学" />
+    <meta property="og:description" content="于天行（Tianxing Yu）的个人网站。北京大学 2025 级本科生，关注金融学与计算机科学。这里有个人介绍、项目、中英双语随笔和联系方式。" />
+    <meta property="og:url" content="https://skywalker.fish/zh/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="于天行的照片" />
+    <meta property="profile:first_name" content="天行" />
+    <meta property="profile:last_name" content="于" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://skywalker.fish/#website","url":"https://skywalker.fish/","name":"Tianxing Yu","alternateName":["于天行","skywalker.fish"],"inLanguage":["en","zh-CN"],"author":{"@id":"https://skywalker.fish/#person"},"publisher":{"@id":"https://skywalker.fish/#person"}},{"@type":"ProfilePage","@id":"https://skywalker.fish/zh/","url":"https://skywalker.fish/zh/","name":"于天行（Tianxing Yu）· 北京大学","description":"于天行（Tianxing Yu）的个人网站。北京大学 2025 级本科生，关注金融学与计算机科学。这里有个人介绍、项目、中英双语随笔和联系方式。","inLanguage":"zh-CN","isPartOf":{"@id":"https://skywalker.fish/#website"},"about":{"@id":"https://skywalker.fish/#person"},"mainEntity":{"@id":"https://skywalker.fish/#person"},"primaryImageOfPage":{"@id":"https://skywalker.fish/#avatar"},"dateModified":"2026-12-10"},{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","alternateName":["Tianxing Yu","Yu Tianxing","SkywalkerFish"],"givenName":"天行","familyName":"于","url":"https://skywalker.fish/","image":{"@id":"https://skywalker.fish/#avatar"},"email":"mailto:txyu25@stu.pku.edu.cn","description":"北京大学 2025 级本科生，关注金融学与计算机科学；开发者、金融研究员，出生于哈尔滨，近来主要学习机器学习。","birthPlace":{"@type":"Place","name":"哈尔滨"},"affiliation":{"@type":"CollegeOrUniversity","name":"北京大学","url":"https://www.pku.edu.cn/","sameAs":"https://en.wikipedia.org/wiki/Peking_University"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"北京大学","url":"https://www.pku.edu.cn/"},{"@type":"HighSchool","name":"哈尔滨市第三中学校"},{"@type":"HighSchool","name":"哈尔滨工业大学附属中学校"}],"knowsAbout":["计算机科学","机器学习","金融学","量化金融","软件开发"],"knowsLanguage":["zh-CN","en"],"sameAs":["https://github.com/CavemaninIceAge","https://www.zhihu.com/people/changqin1917","https://huggingface.co/SkywalkerFish","https://www.quora.com/profile/SkywalkerFish"]},{"@type":"ImageObject","@id":"https://skywalker.fish/#avatar","url":"https://skywalker.fish/images/avatar.png","contentUrl":"https://skywalker.fish/images/avatar.png","width":375,"height":400,"caption":"于天行的照片"},{"@type":"ItemList","@id":"https://skywalker.fish/zh/#projects","name":"项目","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"CreativeWork","name":"哈三中校友会采访","description":"校友会采访记录。","url":"https://github.com/CavemaninIceAge/harbin-no3-alumni-interview","associatedMedia":{"@type":"MediaObject","contentUrl":"https://skywalker.fish/files/%E5%93%88%E4%B8%89%E4%B8%AD%E6%A0%A1%E5%8F%8B%E4%BC%9A%E9%87%87%E8%AE%BF.pdf"},"creator":{"@id":"https://skywalker.fish/#person"}}},{"@type":"ListItem","position":2,"item":{"@type":"SoftwareSourceCode","name":"skywalker.fish","description":"你正在浏览的个人网站。","url":"https://github.com/CavemaninIceAge/skywalker.fish","codeRepository":"https://github.com/CavemaninIceAge/skywalker.fish","creator":{"@id":"https://skywalker.fish/#person"}}},{"@type":"ListItem","position":3,"item":{"@type":"SoftwareSourceCode","name":"Mahjong","description":"与 XXY、ZRZ 合作开发的四川麻将自动求解方法。","url":"https://github.com/Yizhilaomuji/Mahjong","codeRepository":"https://github.com/Yizhilaomuji/Mahjong","contributor":{"@id":"https://skywalker.fish/#person"}}},{"@type":"ListItem","position":4,"item":{"@type":"SoftwareSourceCode","name":"Amazon_Chess_AI","description":"别样的亚马逊棋大战。","url":"https://github.com/CavemaninIceAge/Amazon_Chess_AI","codeRepository":"https://github.com/CavemaninIceAge/Amazon_Chess_AI","creator":{"@id":"https://skywalker.fish/#person"}}},{"@type":"ListItem","position":5,"item":{"@type":"CreativeWork","name":"模拟政协——关于推动非本地高中生心理健康发展与生活状况改善的提案","description":"模拟政协活动提案，关注非本地高中生的心理健康与生活状况。","url":"https://github.com/CavemaninIceAge/model-cppcc-proposal","associatedMedia":{"@type":"MediaObject","contentUrl":"https://skywalker.fish/files/%E6%A8%A1%E6%8B%9F%E6%94%BF%E5%8D%8F-%E6%8F%90%E6%A1%88.docx"},"creator":{"@id":"https://skywalker.fish/#person"}}}]},{"@type":"Blog","@id":"https://skywalker.fish/zh/#essays","name":"随笔 · 于天行","url":"https://skywalker.fish/zh/#essays","inLanguage":"zh-CN","author":{"@id":"https://skywalker.fish/#person"},"blogPost":[{"@type":"BlogPosting","headline":"改革妄想","url":"https://skywalker.fish/zh/essays/delusion-of-reform/","datePublished":"2026-09-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"唯一的读者","url":"https://skywalker.fish/zh/essays/the-only-reader/","datePublished":"2026-09-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"钥匙和门","url":"https://skywalker.fish/zh/essays/key-and-door/","datePublished":"2026-09-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"谁没来","url":"https://skywalker.fish/zh/essays/who-did-not-come/","datePublished":"2026-09-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"我以为会有声音","url":"https://skywalker.fish/zh/essays/i-thought-there-would-be-a-sound/","datePublished":"2026-09-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"大一下终","url":"https://skywalker.fish/zh/essays/freshman-spring-end/","datePublished":"2026-06-26","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"缝里的风","url":"https://skywalker.fish/zh/essays/wind-in-cracks/","datePublished":"2026-06-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"它比我先死了","url":"https://skywalker.fish/zh/essays/it-died-before-me/","datePublished":"2026-06-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"在废墟上跳舞","url":"https://skywalker.fish/zh/essays/dancing-on-ruins/","datePublished":"2026-06-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"她从来没有那么强大","url":"https://skywalker.fish/zh/essays/she-was-never-that-strong/","datePublished":"2026-06-02","inLanguage":"zh-CN","genre":"小说"},{"@type":"BlogPosting","headline":"永远的北京","url":"https://skywalker.fish/zh/essays/beijing-station/","datePublished":"2026-05-29","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"转专业夏前夜","url":"https://skywalker.fish/zh/essays/transfer-summer-eve/","datePublished":"2026-05-14","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"追逐下一道闪电（机考前的一个深夜）","url":"https://skywalker.fish/zh/essays/chasing-lightning/","datePublished":"2026-05-11","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"一种理想的中产阶级家庭","url":"https://skywalker.fish/zh/essays/ideal-middle-class/","datePublished":"2026-05-10","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"在鱼鳞洲的日落","url":"https://skywalker.fish/zh/essays/yulinzhou-sunset/","datePublished":"2026-01-30","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"生日自贺","url":"https://skywalker.fish/zh/essays/birthday-self/","datePublished":"2025-10-01","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"日记-在雁荡山","url":"https://skywalker.fish/zh/essays/diary-20250718/","datePublished":"2025-07-18","inLanguage":"zh-CN","genre":"日记"},{"@type":"BlogPosting","headline":"我的父亲于洋鹏","url":"https://skywalker.fish/zh/essays/not-crushed-by-ruins/","datePublished":"2025-07-17","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"日记-想起千六的一篇文章","url":"https://skywalker.fish/zh/essays/diary-20250711/","datePublished":"2025-07-11","inLanguage":"zh-CN","genre":"日记"},{"@type":"BlogPosting","headline":"日记-选择北京大学","url":"https://skywalker.fish/zh/essays/diary-20250703/","datePublished":"2025-07-03","inLanguage":"zh-CN","genre":"日记"},{"@type":"BlogPosting","headline":"日记-献给阿尔吉侬的花束","url":"https://skywalker.fish/zh/essays/diary-20250612/","datePublished":"2025-06-12","inLanguage":"zh-CN","genre":"日记"},{"@type":"BlogPosting","headline":"高考后第一天！","url":"https://skywalker.fish/zh/essays/after-gaokao-day1/","datePublished":"2025-06-10","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"当我再度拉帘醒来，天边新月如钩","url":"https://skywalker.fish/zh/essays/crescent-at-dawn/","datePublished":"2025-06-01","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"距离高考15天","url":"https://skywalker.fish/zh/essays/15-days-to-gaokao/","datePublished":"2025-05-23","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"距离高考111天-犯胃病","url":"https://skywalker.fish/zh/essays/stomachache-111-days/","datePublished":"2025-02-16","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"距高考169天特别增载","url":"https://skywalker.fish/zh/essays/69-days/","datePublished":"2024-12-20","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"重读一首诗","url":"https://skywalker.fish/zh/essays/rereading-a-poem/","datePublished":"2024-09-10","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"水田","url":"https://skywalker.fish/zh/essays/paddy-field/","datePublished":"2024-09-10","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"没在塘沽看到海，却在北大看见湖","url":"https://skywalker.fish/zh/essays/beida-lake/","datePublished":"2024-09-03","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"清晨在田野上？","url":"https://skywalker.fish/zh/essays/morning-in-the-fields/","datePublished":"2024-09-01","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"日记-决心写《未选择的路》","url":"https://skywalker.fish/zh/essays/resolve-to-write/","datePublished":"2024-08-16","inLanguage":"zh-CN","genre":"日记"},{"@type":"BlogPosting","headline":"库尔勒大香梨","url":"https://skywalker.fish/zh/essays/korla-pear/","datePublished":"2024-08-16","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"羡慕你们中学时代的恋爱","url":"https://skywalker.fish/zh/essays/envious-young-love/","datePublished":"2024-08-12","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"抵达北京！","url":"https://skywalker.fish/zh/essays/arrived-beijing/","datePublished":"2024-07-10","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"在天津","url":"https://skywalker.fish/zh/essays/in-tianjin/","datePublished":"2024-07-09","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"在开原","url":"https://skywalker.fish/zh/essays/in-kaiyuan/","datePublished":"2024-07-03","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"在四平","url":"https://skywalker.fish/zh/essays/in-siping/","datePublished":"2024-07-02","inLanguage":"zh-CN","genre":"随笔"},{"@type":"BlogPosting","headline":"日记","url":"https://skywalker.fish/zh/essays/diary-20240701/","datePublished":"2024-07-01","inLanguage":"zh-CN","genre":"日记"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="Skip to content">跳到正文</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="#top" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="Tianxing Yu">于天行</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="主导航">
+          <a href="#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+          <a href="#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+          <a href="#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays">随笔</a>
+          <a href="#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="选择语言">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="true" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="false" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="Menu">菜单</summary>
+            <nav data-nav="" aria-label="主导航">
+              <a href="#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+              <a href="#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+              <a href="#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays">随笔</a>
+              <a href="#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="zh">
+    <section id="top" class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow">金融学 · 计算机科学</p>
+        <h1>于天行<span class="name-alt" lang="en">Tianxing Yu</span></h1>
+        <p class="role">北京大学本科生 · 2025 级</p>
+        <p class="affiliation">开发者、金融研究员、社会评论爱好者，汉族男性</p>
+        <div class="hero-actions">
+          <a class="button primary" href="mailto:txyu25@stu.pku.edu.cn">邮箱</a>
+          <a class="button" href="https://github.com/CavemaninIceAge" target="_blank" rel="me noopener noreferrer">GitHub</a>
+          <a class="button" href="https://www.zhihu.com/people/changqin1917" target="_blank" rel="me noopener noreferrer">知乎</a>
+          <a class="button" href="https://huggingface.co/SkywalkerFish" target="_blank" rel="me noopener noreferrer">HuggingFace</a>
+        </div>
+      </div>
+      <figure class="portrait-wrap">
+        <img src="/images/avatar.png" alt="于天行的照片" width="375" height="400" fetchpriority="high">
+        <figcaption>北京大学 · 北京</figcaption>
+      </figure>
+    </section>
+    <section id="about" class="section about-section">
+      <div class="shell">
+        <div class="section-heading section-heading--compact"><h2>关于我</h2></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="bio">我出生在哈尔滨，现在在北京中关村读书。我很喜欢计算机科学相关的工作，最近主要在学习机器学习方向。我与学长有过一个量化金融的项目；除此以外，我还接过一些外包的软件开发业务。我希望多做一些实务的事情，长期中可以成为一个能胜任的高级计算机工程师。我有一只很好的猫咪叫喵喵。</p>
+            <h3>未来愿景</h3>
+            <p class="future">多学一点计算机科学，多参加科研与项目，早日成为一个懂很多领域技术细节的专家，在很远的未来可能是企业家。</p>
+          </div>
+          <div class="education">
+            <h3>教育经历</h3>
+            <ol class="background-list">
+              
+              <li>
+                <img src="/images/pku-emblem.png" alt="北京大学校徽" width="44" height="44">
+                <div><strong>北京大学</strong><span>本科 · 2025 级</span></div>
+              </li>
+              <li>
+                <img src="/images/h3z-emblem.png" alt="哈尔滨市第三中学校校徽" width="44" height="44">
+                <div><strong>哈尔滨市第三中学校</strong></div>
+              </li>
+              <li>
+                <img src="/images/gdfz-emblem.png" alt="哈尔滨工业大学附属中学校校徽" width="44" height="44">
+                <div><strong>哈尔滨工业大学附属中学校</strong></div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section projects-section">
+      <div class="shell">
+        <div class="section-heading"><h2>项目</h2></div>
+        <div class="project-list">
+          
+          <article class="project-card">
+            <div class="project-copy">
+              <h3>哈三中校友会采访</h3>
+              <p>校友会采访记录。</p>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/CavemaninIceAge/harbin-no3-alumni-interview" target="_blank" rel="noopener noreferrer">访问项目 <span aria-hidden="true">↗</span></a>
+              <a href="/files/哈三中校友会采访.pdf" download="">下载中文原稿 <span aria-hidden="true">↓</span></a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-copy">
+              <h3>skywalker.fish</h3>
+              <p>你正在浏览的个人网站。</p>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/CavemaninIceAge/skywalker.fish" target="_blank" rel="noopener noreferrer">访问项目 <span aria-hidden="true">↗</span></a>
+              
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-copy">
+              <h3>Mahjong</h3>
+              <p>与 XXY、ZRZ 合作开发的四川麻将自动求解方法。</p>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Yizhilaomuji/Mahjong" target="_blank" rel="noopener noreferrer">访问项目 <span aria-hidden="true">↗</span></a>
+              
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-copy">
+              <h3>Amazon_Chess_AI</h3>
+              <p>别样的亚马逊棋大战。</p>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/CavemaninIceAge/Amazon_Chess_AI" target="_blank" rel="noopener noreferrer">访问项目 <span aria-hidden="true">↗</span></a>
+              
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-copy">
+              <h3>模拟政协——关于推动非本地高中生心理健康发展与生活状况改善的提案</h3>
+              <p>模拟政协活动提案，关注非本地高中生的心理健康与生活状况。</p>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/CavemaninIceAge/model-cppcc-proposal" target="_blank" rel="noopener noreferrer">访问项目 <span aria-hidden="true">↗</span></a>
+              <a href="/files/模拟政协-提案.docx" download="">下载中文原稿 <span aria-hidden="true">↓</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="essays" class="section essays-section">
+      <div class="shell">
+        <div class="section-heading"><h2>随笔</h2></div>
+        <div class="essay-year-nav" role="group" aria-label="随笔"><button type="button" class="filter-button is-active" data-year="all" aria-pressed="true">全部 <span>38</span></button><button type="button" class="filter-button" data-year="2026" aria-pressed="false">2026 <span>15</span></button><button type="button" class="filter-button" data-year="2025" aria-pressed="false">2025 <span>10</span></button><button type="button" class="filter-button" data-year="2024" aria-pressed="false">2024 <span>13</span></button></div>
+        <div class="essay-list">
+          
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-09-02">2026年9月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/delusion-of-reform/" data-essay="delusion-of-reform">改革妄想</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-09-02">2026年9月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/the-only-reader/" data-essay="the-only-reader">唯一的读者</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-09-02">2026年9月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/key-and-door/" data-essay="key-and-door">钥匙和门</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-09-02">2026年9月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/who-did-not-come/" data-essay="who-did-not-come">谁没来</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-09-02">2026年9月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/i-thought-there-would-be-a-sound/" data-essay="i-thought-there-would-be-a-sound">我以为会有声音</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-06-26">2026年6月26日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/freshman-spring-end/" data-essay="freshman-spring-end">大一下终</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-06-02">2026年6月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/wind-in-cracks/" data-essay="wind-in-cracks">缝里的风</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-06-02">2026年6月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/it-died-before-me/" data-essay="it-died-before-me">它比我先死了</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-06-02">2026年6月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/dancing-on-ruins/" data-essay="dancing-on-ruins">在废墟上跳舞</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-06-02">2026年6月2日</time>
+            <div>
+              <span class="tag">小说</span>
+              <h3><a href="/zh/essays/she-was-never-that-strong/" data-essay="she-was-never-that-strong">她从来没有那么强大</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-05-29">2026年5月29日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/beijing-station/" data-essay="beijing-station">永远的北京</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-05-14">2026年5月14日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/transfer-summer-eve/" data-essay="transfer-summer-eve">转专业夏前夜</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-05-11">2026年5月11日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/chasing-lightning/" data-essay="chasing-lightning">追逐下一道闪电（机考前的一个深夜）</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-05-10">2026年5月10日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/ideal-middle-class/" data-essay="ideal-middle-class">一种理想的中产阶级家庭</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2026">
+            <time datetime="2026-01-30">2026年1月30日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/yulinzhou-sunset/" data-essay="yulinzhou-sunset">在鱼鳞洲的日落</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-10-01">2025年10月1日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/birthday-self/" data-essay="birthday-self">生日自贺</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-07-18">2025年7月18日</time>
+            <div>
+              <span class="tag">日记</span>
+              <h3><a href="/zh/essays/diary-20250718/" data-essay="diary-20250718">日记-在雁荡山</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-07-17">2025年7月17日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/not-crushed-by-ruins/" data-essay="not-crushed-by-ruins">我的父亲于洋鹏</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-07-11">2025年7月11日</time>
+            <div>
+              <span class="tag">日记</span>
+              <h3><a href="/zh/essays/diary-20250711/" data-essay="diary-20250711">日记-想起千六的一篇文章</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-07-03">2025年7月3日</time>
+            <div>
+              <span class="tag">日记</span>
+              <h3><a href="/zh/essays/diary-20250703/" data-essay="diary-20250703">日记-选择北京大学</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-06-12">2025年6月12日</time>
+            <div>
+              <span class="tag">日记</span>
+              <h3><a href="/zh/essays/diary-20250612/" data-essay="diary-20250612">日记-献给阿尔吉侬的花束</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-06-10">2025年6月10日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/after-gaokao-day1/" data-essay="after-gaokao-day1">高考后第一天！</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-06-01">2025年6月1日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/crescent-at-dawn/" data-essay="crescent-at-dawn">当我再度拉帘醒来，天边新月如钩</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-05-23">2025年5月23日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/15-days-to-gaokao/" data-essay="15-days-to-gaokao">距离高考15天</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2025">
+            <time datetime="2025-02-16">2025年2月16日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/stomachache-111-days/" data-essay="stomachache-111-days">距离高考111天-犯胃病</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-12-20">2024年12月20日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/69-days/" data-essay="69-days">距高考169天特别增载</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-09-10">2024年9月10日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/rereading-a-poem/" data-essay="rereading-a-poem">重读一首诗</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-09-10">2024年9月10日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/paddy-field/" data-essay="paddy-field">水田</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-09-03">2024年9月3日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/beida-lake/" data-essay="beida-lake">没在塘沽看到海，却在北大看见湖</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-09-01">2024年9月1日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/morning-in-the-fields/" data-essay="morning-in-the-fields">清晨在田野上？</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-08-16">2024年8月16日</time>
+            <div>
+              <span class="tag">日记</span>
+              <h3><a href="/zh/essays/resolve-to-write/" data-essay="resolve-to-write">日记-决心写《未选择的路》</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-08-16">2024年8月16日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/korla-pear/" data-essay="korla-pear">库尔勒大香梨</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-08-12">2024年8月12日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/envious-young-love/" data-essay="envious-young-love">羡慕你们中学时代的恋爱</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-07-10">2024年7月10日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/arrived-beijing/" data-essay="arrived-beijing">抵达北京！</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-07-09">2024年7月9日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/in-tianjin/" data-essay="in-tianjin">在天津</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-07-03">2024年7月3日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/in-kaiyuan/" data-essay="in-kaiyuan">在开原</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-07-02">2024年7月2日</time>
+            <div>
+              <span class="tag">随笔</span>
+              <h3><a href="/zh/essays/in-siping/" data-essay="in-siping">在四平</a></h3>
+            </div>
+          </article>
+          <article class="essay-item" data-year="2024">
+            <time datetime="2024-07-01">2024年7月1日</time>
+            <div>
+              <span class="tag">日记</span>
+              <h3><a href="/zh/essays/diary-20240701/" data-essay="diary-20240701">日记</a></h3>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section contact-section">
+      <div class="shell contact-grid">
+        <div><h2>联系我</h2></div>
+        <div class="contact-details">
+          <a href="mailto:txyu25@stu.pku.edu.cn">txyu25@stu.pku.edu.cn</a>
+          <p>电话：15045089401<br>QQ：2813243845</p>
+          <div class="contact-links">
+            <a href="https://github.com/CavemaninIceAge" target="_blank" rel="me noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.zhihu.com/people/changqin1917" target="_blank" rel="me noopener noreferrer">知乎 ↗</a>
+            <a href="https://huggingface.co/SkywalkerFish" target="_blank" rel="me noopener noreferrer">HuggingFace ↗</a>
+            <a href="https://www.quora.com/profile/SkywalkerFish" target="_blank" rel="me noopener noreferrer">Quora ↗</a>
+          </div>
+          <p class="contact-note">未完待续</p>
+        </div>
+      </div>
+    </section></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="Tianxing Yu">于天行</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="Back to top ↑">回到顶部 ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

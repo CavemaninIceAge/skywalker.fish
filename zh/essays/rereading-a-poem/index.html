@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1eb" />
+    <script>
+      /* Each language has its own prerendered page. A ?lang= link, or a language the visitor chose
+         earlier when the address names none, opens that edition right away. Mirrors initialLanguage(). */
+      (function () {
+        var page = document.documentElement.lang === "zh-CN" ? "zh" : "en";
+        var url = new URL(location.href);
+        var wanted = url.searchParams.get("lang");
+        if (wanted !== "zh" && wanted !== "en") {
+          if (/^\/(zh|en)(\/|$)/.test(url.pathname)) return;
+          try { wanted = localStorage.getItem("skywalker-language"); } catch (error) { return; }
+        }
+        if (wanted !== "zh" && wanted !== "en") return;
+        url.searchParams.delete("lang");
+        var essay = /^\/(?:zh|en)\/essays\/([^/]+)\/?$/.exec(url.pathname);
+        url.pathname = essay ? "/" + wanted + "/essays/" + essay[1] + "/" : wanted === "zh" ? "/zh/" : "/";
+        if (wanted !== page) location.replace(url.href);
+      })();
+    </script>
+    <!-- generated:head -->
+    <title>重读一首诗 · 于天行</title>
+    <meta name="description" content="当蜘蛛网无情地查封了我的炉台，当灰烬的余烟叹息着贫困的悲哀，我依然固执地铺平失望的灰烬，用美丽的雪花写下：相信未来。当我的紫葡萄化为深秋的露水，当我的鲜花依偎在…" />
+    <meta name="author" content="Tianxing Yu (于天行)" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="canonical" href="https://skywalker.fish/zh/essays/rereading-a-poem/" />
+    <link rel="alternate" hreflang="en" href="https://skywalker.fish/en/essays/rereading-a-poem/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://skywalker.fish/zh/essays/rereading-a-poem/" />
+    <link rel="alternate" hreflang="x-default" href="https://skywalker.fish/en/essays/rereading-a-poem/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Tianxing Yu · 于天行" />
+    <meta property="og:title" content="重读一首诗 · 于天行" />
+    <meta property="og:description" content="当蜘蛛网无情地查封了我的炉台，当灰烬的余烟叹息着贫困的悲哀，我依然固执地铺平失望的灰烬，用美丽的雪花写下：相信未来。当我的紫葡萄化为深秋的露水，当我的鲜花依偎在…" />
+    <meta property="og:url" content="https://skywalker.fish/zh/essays/rereading-a-poem/" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:image" content="https://skywalker.fish/images/avatar.png" />
+    <meta property="og:image:width" content="375" />
+    <meta property="og:image:height" content="400" />
+    <meta name="twitter:card" content="summary" />
+    <meta property="og:image:alt" content="于天行的照片" />
+    <meta property="article:published_time" content="2024-09-10" />
+    <meta property="article:author" content="https://skywalker.fish/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://skywalker.fish/zh/essays/rereading-a-poem/#article","url":"https://skywalker.fish/zh/essays/rereading-a-poem/","mainEntityOfPage":"https://skywalker.fish/zh/essays/rereading-a-poem/","headline":"重读一首诗","name":"重读一首诗","description":"当蜘蛛网无情地查封了我的炉台，当灰烬的余烟叹息着贫困的悲哀，我依然固执地铺平失望的灰烬，用美丽的雪花写下：相信未来。当我的紫葡萄化为深秋的露水，当我的鲜花依偎在…","datePublished":"2024-09-10","inLanguage":"zh-CN","genre":"随笔","author":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"publisher":{"@type":"Person","@id":"https://skywalker.fish/#person","name":"于天行","url":"https://skywalker.fish/"},"image":"https://skywalker.fish/images/avatar.png","isPartOf":{"@type":"Blog","@id":"https://skywalker.fish/zh/#essays","name":"随笔 · 于天行","url":"https://skywalker.fish/zh/#essays"},"workTranslation":{"@id":"https://skywalker.fish/en/essays/rereading-a-poem/#article"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"于天行","item":"https://skywalker.fish/zh/"},{"@type":"ListItem","position":2,"name":"重读一首诗","item":"https://skywalker.fish/zh/essays/rereading-a-poem/"}]}]}</script>
+    <!-- /generated:head -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/i18n.js" defer></script>
+    <script src="/essay-catalog.js" defer></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipToContent" data-alt="Skip to content">跳到正文</a>
+    <header class="site-header">
+      <div class="shell nav-wrap">
+        <a class="wordmark" href="/zh/" data-home=""><span class="wordmark-text" data-i18n="name" data-alt="Tianxing Yu">于天行</span><span class="wordmark-dot" aria-hidden="true">.</span></a>
+        <nav class="desktop-nav" data-nav="" aria-label="主导航">
+          <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+          <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+          <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+          <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+        </nav>
+        <div class="nav-right">
+          <div class="language-switch" role="group" aria-label="选择语言">
+            <button type="button" data-language="zh" lang="zh-CN" aria-label="切换到中文" aria-pressed="true" data-alt="中文">中文</button>
+            <button type="button" data-language="en" lang="en" aria-label="Switch to English" aria-pressed="false" data-alt="English">English</button>
+          </div>
+          <details class="mobile-menu">
+            <summary data-i18n="menu" data-alt="Menu">菜单</summary>
+            <nav data-nav="" aria-label="主导航">
+              <a href="/zh/#about" data-home="#about" data-i18n="navAbout" data-alt="About">关于</a>
+              <a href="/zh/#projects" data-home="#projects" data-i18n="navProjects" data-alt="Projects">项目</a>
+              <a href="/zh/#essays" data-home="#essays" data-i18n="navEssays" data-alt="Essays" aria-current="page">随笔</a>
+              <a href="/zh/#contact" data-home="#contact" data-i18n="navContact" data-alt="Contact">联系</a>
+            </nav>
+          </details>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" data-prerendered="zh"><div class="article-page shell"><a class="back-link" href="/zh/#essays" onclick="leaveEssay(event)">← 返回随笔</a><article class="essay-article">
+      <header class="essay-header">
+        <p class="tag">随笔</p>
+        <h1>重读一首诗</h1>
+        <p class="essay-date"><time datetime="2024-09-10">2024年9月10日</time></p>
+        <div class="reading-controls" role="group" aria-label="阅读方式">
+    <button type="button" class="filter-button reading-option is-active" aria-pressed="true" onclick="setEssayMode('original')">原文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('translation')">译文</button><button type="button" class="filter-button reading-option" aria-pressed="false" onclick="setEssayMode('parallel')">对照</button>
+  </div>
+      </header><p class="translation-note">中文原文</p><div class="essay-body" lang="zh-CN">
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="0">当蜘蛛网无情地查封了我的炉台，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="1">当灰烬的余烟叹息着贫困的悲哀，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="2">我依然固执地铺平失望的灰烬，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="3">用美丽的雪花写下：相信未来。</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="4"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="5">当我的紫葡萄化为深秋的露水，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="6">当我的鲜花依偎在别人的情怀，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="7">我依然固执地用凝霜的枯藤，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="8">在凄凉的大地上写下：相信未来。</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="9"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="10">我要用手指那涌向天边的排浪，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="11">我要用手掌那托起太阳的大海，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="12">摇曳着曙光那支温暖漂亮的笔杆，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="13">用孩子的笔体写下：相信未来。</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="14"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="15">我之所以坚定地相信未来，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="16">是我相信未来人们的眼睛——</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="17">她有拨开历史风尘的睫毛，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="18">她有看透岁月篇章的瞳孔。</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="19"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="20">不管人们对于我们腐烂的皮肉，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="21">那些迷途的惆怅，失败的苦痛，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="22">是寄予感动的热泪，深切的同情，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="23">还是给以轻蔑的微笑，辛辣的嘲讽。</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="24"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="25">我坚信人们对于我们的脊骨，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="26">那无数次地探索、迷途、失败和成功，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="27">一定会给予热情、客观、公正的评定，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="28">是的，我焦急地等待着他们的评定。</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="29"><br></p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="30">朋友，坚定地相信未来吧，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="31">相信不屈不挠的努力，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="32">相信战胜死亡的年轻，</p>
+<p style="line-height:2.4;text-indent:0;margin-bottom:0" data-paragraph="33">相信未来，热爱生命。</p>
+</div></article></div></main>
+    <footer class="site-footer">
+      <div class="shell">
+        <p>© 2026 <span data-i18n="name" data-alt="Tianxing Yu">于天行</span></p>
+        <p><a href="#top" data-i18n="backToTop" data-alt="Back to top ↑">回到顶部 ↑</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
